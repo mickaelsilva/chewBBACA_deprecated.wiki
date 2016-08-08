@@ -8,7 +8,7 @@ This page was created with the dual purpose of serving as readme file and tutori
 
 ## Tutorial contents
  
- 1. Setting up the analysis  
+[ 1. Setting up the analysis  ](SetUp)
  2. wgMLST schema creation  
  3. Allele call using the wgMLST schema
  4. Defining a cgMLST schema from the wgMLST schema
