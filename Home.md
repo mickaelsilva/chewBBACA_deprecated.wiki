@@ -4,10 +4,9 @@
 
 chewBBACA is a comprehensive pipeline for the creation and validation of whole genome and core genome MultiLocus Sequence Typing (wg/cgMLST) schemas, providing an allele calling algorithm based on Blast Score Ration that can be run in multiprocessor settings and a set of functions to visualize and validate allele variation in the loci.
 
-This page was created with the dual purpose of serving as readme file and tutorial for the software.
+This wiki was created with the dual purpose of serving as readme file and tutorial for the software.
 
-## Tutorial contents
- * 
+## Tutorial contents 
 1. [ Setting up the analysis  ](SetUp)
 2. [ wgMLST schema creation  ]  (wgMLSTcreation)
 3. [ Allele call using the wgMLST schema  ] (AlleleCalling)
