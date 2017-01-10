@@ -6,6 +6,14 @@ chewBBACA is a comprehensive pipeline for the creation and validation of whole g
 
 This wiki was created with the dual purpose of serving as readme file and tutorial for the software.
 
+Important Notes before starting:
+
+    For chewBBACA, the definition of an allele is that each allele must represent a complete Coding Domain Sequence, with starting codon and stop codon according to the NCBI genetic code table 11. It will automatically exclude any allele which DNA sequence that does not contain start or stop codon and that it's length is not multiple of three. The allele identification is performed using Prodigal 2.6.0 .
+    All the referenced lists of files must contain full path for the files.
+    Make sure that your fasta files are UNIX format. If they were created in Linux or MacOS systems they should be in the correct format, but if they were created in Windows systems , you should do a a quick conversion using for example dos2unix.
+
+
+
 ## Tutorial contents 
 1. [ Setting up the analysis  ](SetUp)
 2. [ wgMLST schema creation  ]  (wgMLSTcreation)
