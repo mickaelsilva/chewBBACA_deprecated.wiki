@@ -74,6 +74,3 @@ NC_017162.fna	gi|384129960|ref|NC_017162.1|&967461-968292&+	LNF
 NC_011586.fna	gi|213155370|ref|NC_011586.1|&997690-998521&+	LNF
 NC_011595.fna	gi|215481761|ref|NC_011595.1|&2897154-2897985&-	LNF
 ```
-----------
-
-### 4. Selecting a cgMLST schema from the wgMLST schema 
