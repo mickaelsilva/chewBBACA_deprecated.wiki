@@ -11,4 +11,4 @@
  * 4.1 Detect possible paralog loci
  * 4.2 Evaluate wgMLST call quality per genome
  * 4.3 Creating a clean allelic profile for PHYLOViZ
-5. [  Allele calling using the cgMLST schema  ] (cgMLST_AlleleCalling)
+5. [  Evaluate your schema  ] (SchemaEval)
