@@ -4,6 +4,8 @@
  * 1.2 PATH settings for chewBBACA
  * 1.3 Folder structure
 2. [ wgMLST schema creation  ]  (wgMLSTcreation)
+ * Create the schema based on genomes
+ * Create the schema based on annotated genomes
 3. [ Allele call using the wgMLST schema  ] (AlleleCalling)
 4. [  Defining a cgMLST schema from the wgMLST schema  ] (cgMLSTdefinition)
  * 4.1 Detect possible paralog loci
