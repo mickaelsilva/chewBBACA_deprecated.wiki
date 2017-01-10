@@ -33,7 +33,7 @@ Python dependencies:
 
 Other dependencies:
 * BLAST 2.5.0+ ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.5.0/
-* [Prodigal 2.6.0 ](https://github.com/hyattpd/prodigal/releases/)
+* [Prodigal 2.6.0 ](https://github.com/hyattpd/prodigal/releases/) or above
 
 **1.2 PATH settings for chewBBACA**
 
