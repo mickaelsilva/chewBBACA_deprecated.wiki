@@ -11,5 +11,4 @@ This wiki was created with the dual purpose of serving as readme file and tutori
 2. [ wgMLST schema creation  ]  (wgMLSTcreation)
 3. [ Allele call using the wgMLST schema  ] (AlleleCalling)
 4. [  Defining a cgMLST schema from the wgMLST schema  ] (cgMLSTdefinition)
-5. [  Validating the cgMLST schema   ] (cgMLSTvalidation)
-6. [  Allele calling using the cgMLST schema  ] (cgMLST_AlleleCalling)
+5. [  Allele calling using the cgMLST schema  ] (cgMLST_AlleleCalling)
