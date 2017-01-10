@@ -1,6 +1,6 @@
 ### 4. Selecting a cgMLST schema from the wgMLST schema 
 
-** 4.1 Detect possible paralog loci **
+**4.1 Detect possible paralog loci**
 
 1. Run the `ParalogPrunning.py.` script using `contigsInfo.txt` output.
 
@@ -30,7 +30,7 @@ Both locus presented had an exact match or an infered allele for one genome, whi
 **TODO@JAC: Explain better this section. E**
 
 
-** 4.2 Evaluate wgMLST call quality per genome **
+**4.2 Evaluate wgMLST call quality per genome**
 
 
 Usefull to determine a core genome and remove genomes that may have technical issues. The algorithm description is the following:
