@@ -1,0 +1,79 @@
+### 3.  Allele call using the wgMLST schema 
+
+Having defined the wgMLST schema with one allele per locus, we can proceed to use it to call alleles on the target genomes.  The command is the following:
+
+	% BBACA.py -i listGenomes.txt -g listGenes.txt -o Results --cpu 3 -b /home/user/blast2.5.0/blastp
+
+**Parameters** 
+`-i` file containing the path to the list of genomes. One file path (must be full path) to any fasta/multifasta file containing all the complete or draft genomes you want to call alleles for.
+
+`-g` file containing the path to the list of alleles
+
+`-o` prefix for the output files. ID for the allele call run
+
+`--cpu` Number of cpus to use
+
+`-v`,`--verbose`  verbose mode(optional). Provides more output of the run.
+
+`-b` Blastp full path (optional). In case of slurm system BLAST version being outdated it may be hard to use a different one, use this option using the full path of the blastp executable
+
+`--bsr` BSR minimum value (optional). Default value is 0.6.
+
+`--so` Split output files by sample (optional). Default is all results concatenated.
+
+
+This will use by default, number of CPUs available minus 2 and can be called in a SLURM HPC by  srun  
+
+`srun -c 62 --mem 50G BBACA.py -i listgenomes.txt -g listgenes.txt -o OutPrefix --cpu 62`
+
+**Note:** If by some reason the process is interrupted (server crash, etc), running the command line with the same inputs  will display the option to resume the  allele call, avoiding lost computing time.   
+
+
+**Outputs files**:
+```
+./< outPrefix >_< datestamp>/< outPrefix >_statistics.txt
+./< outPrefix >_< datestamp>/< outPrefix >_contigsInfo.txt
+./< outPrefix >_< datestamp>/< outPrefix >_Alleles.txt 
+```
+An abridged example `./< outPrefix >_< datestamp>/< outPrefix >_statistics.txt` file:
+
+```
+Stats:	EXC	INF	LNF	PLOT	NIPL	ALM	ASM
+NC_017162.fna	892	2319	1909	0	104	5	37	
+NC_011586.fna	1563	1697	1809	0	116	6	75	
+```
+
+The column headers stand for:
+* EXC - allele has exact match (100% identity)
+* INF - infered allele with prodigal
+* LNF - locus not found
+* PLOT - locus on the tip of the contig (partial match)
+* NIPL - Non informative paralogous locus . Two or more BLAST matches with BSR>0.6 for the protein, indicate that the locus could have paralogous and should be removed from the analysis. A high number of NIPL may also indicate a poor assembled genome, with a high number of smaller contigs.
+* ALM - allele 20% larger than locus size mode (match CDS lenght> locus mode length + locus mode length * 0.2)
+* ASM - allele 20% smaller than locus size mode (match CDS lenght < locus mode length - locus mode length * 0.2)
+
+The ALM and ASM control for the fact that, for the majority of the loci the allele lengths are quite conserved. However some loci can have larger variation in allele length and those should be manually curated.
+
+
+An abridged example of an output file for `< outPrefix >_< datestamp>/< outPrefix >_Alleles.txt`  with only two loci:
+
+```
+FILE	gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	gi_126640115_ref_NC_009085.1_:103903-104649.fasta	
+NC_017162.fna	INF-2	LNF
+NC_011586.fna	INF-3	LNF
+NC_011595.fna	3	LNF
+```
+
+The first column has the filename for which the allele call was performed. The table headers have the filenames of files where the alleles are stored for each loci. (**TODO @JAC** : explain output result )
+ 
+An abridged example of an output file for `< outPrefix >_< datestamp>/< outPrefix >_contigsInfo.txt`  with only two loci:
+
+```
+FILE	gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	gi_126640115_ref_NC_009085.1_:103903-104649.fasta	
+NC_017162.fna	gi|384129960|ref|NC_017162.1|&967461-968292&+	LNF
+NC_011586.fna	gi|213155370|ref|NC_011586.1|&997690-998521&+	LNF
+NC_011595.fna	gi|215481761|ref|NC_011595.1|&2897154-2897985&-	LNF
+```
+----------
+
+### 4. Selecting a cgMLST schema from the wgMLST schema 
