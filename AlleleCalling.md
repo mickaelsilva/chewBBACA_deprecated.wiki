@@ -21,6 +21,8 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 `--so` Split output files by sample (optional). Default is all results concatenated.
 
+`--fc` Force continue (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fc the program will force the resuming with no prompting.
+
 
 This will use by default, number of CPUs available minus 2 and can be called in a SLURM HPC by  srun  
 
@@ -48,7 +50,8 @@ The column headers stand for:
 * INF - infered allele with prodigal
 * LNF - locus not found
 * PLOT - locus on the tip of the contig (partial match)
-* NIPL - Non informative paralogous locus . Two or more BLAST matches with BSR>0.6 for the protein, indicate that the locus could have paralogous and should be removed from the analysis. A high number of NIPL may also indicate a poor assembled genome, with a high number of smaller contigs.
+* NIPH - Non informative paralogous hit . Two or more BLAST matches with BSR>0.6 for the protein, indicate that the locus could have paralogous and should be removed from the analysis. A high number of NIPH may also indicate a poor assembled genome, with a high number of smaller contigs.
+* NIPHEM - same as NIPH but with exact matches.
 * ALM - allele 20% larger than locus size mode (match CDS lenght> locus mode length + locus mode length * 0.2)
 * ASM - allele 20% smaller than locus size mode (match CDS lenght < locus mode length - locus mode length * 0.2)
 
