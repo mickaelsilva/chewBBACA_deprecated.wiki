@@ -23,8 +23,8 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 `--fc` Force continue (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fc the program will force the resuming with no prompting.
 
-
-This will use by default, number of CPUs available minus 2 and can be called in a SLURM HPC by  srun  
+`-t` (Optional) taxon to use for prodigal training input
+Using a SLURM HPC (single node only) by  srun  
 
 `srun -c 62 --mem 50G BBACA.py -i listgenomes.txt -g listgenes.txt -o OutPrefix --cpu 62`
 
