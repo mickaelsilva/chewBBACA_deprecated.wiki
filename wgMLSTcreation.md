@@ -31,6 +31,8 @@ One fasta file per gene in the `-o`directory that is created in the dir where th
 
 `--bsr` (Optional) Minimum BSR for locus similarity. Default at 0.6. 
 
+`-t` (Optional) taxon to use for prodigal training input
+
 
 **Input file definition:**
 
