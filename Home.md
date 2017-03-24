@@ -17,7 +17,7 @@ Use [BBACA gitter](https://gitter.im/BBACA/Lobby) for direct chat interaction.
 
 ## Tutorial contents 
 1. [ Setting up the analysis  ](SetUp)
-2. [ wgMLST schema creation  ]  (wgMLSTcreation)
+2. [wgMLST schema creation ]  (wgMLSTcreation)
 3. [ Allele call using the wgMLST schema  ] (AlleleCalling)
 4. [  Defining a cgMLST schema from the wgMLST schema  ] (cgMLSTdefinition)
 5. [  Evaluate your schema  ] (SchemaEval)
