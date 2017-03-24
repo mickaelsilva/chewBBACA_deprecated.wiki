@@ -16,8 +16,8 @@ Use [BBACA gitter](https://gitter.im/BBACA/Lobby) for direct chat interaction.
  - Make sure that your fasta files are UNIX format. If they were created in Linux or MacOS systems they should be in the correct format, but if they were created in Windows systems , you should do a a quick conversion using for example [dos2unix](http://linuxcommand.org/man_pages/dos2unix1.html).
 
 ## Tutorial contents 
-1. [ Setting up the analysis  ](SetUp)
-2. [wgMLST schema creation ]  (wgMLSTcreation)
-3. [ Allele call using the wgMLST schema  ] (AlleleCalling)
-4. [  Defining a cgMLST schema from the wgMLST schema  ] (cgMLSTdefinition)
-5. [  Evaluate your schema  ] (SchemaEval)
+1. [Setting up the analysis](SetUp)
+2. [wgMLST schema creation](wgMLSTcreation)
+3. [Allele call using the wgMLST schema](AlleleCalling)
+4. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
+5. [Evaluate your schema](SchemaEval)
