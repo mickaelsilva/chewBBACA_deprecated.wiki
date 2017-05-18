@@ -1,5 +1,5 @@
 ### 2. wgMLST schema creation
-#####Define your pan genome schema based on a set of genomes:
+**Define your pan genome schema based on a set of genomes:**
 `PPanGen.py -i listGenomes -o OutputFolderName --cpu 4`
 
 **Parameters**
