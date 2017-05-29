@@ -12,3 +12,4 @@
  * 4.2 Evaluate wgMLST call quality per genome
  * 4.3 Creating a clean allelic profile for PHYLOViZ
 5. [Evaluate your schema](SchemaEval)
+6. [Step by step example](Tutorial-example)
