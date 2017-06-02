@@ -19,7 +19,7 @@ used a bsr of : 0.6`
 
 Paralog detection returned a set of 25 loci that were removed from further analysis.
  
-`/home/user/chewBBACA/createschema/PPanGen.py -i listcgenomes.txt --cpu 6 -o schema_seed -t Streptococcus_Agalactiae`
+`/home/msilva/chewBBACA/utils/ParalogPrunning.py -i alleleCallMatrix.tsv`
  
  
 A set of **1136** loci were found to be present in all the analyzed complete genomes, while **1266** loci were present in at least 95%.
