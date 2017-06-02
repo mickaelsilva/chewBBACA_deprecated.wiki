@@ -6,8 +6,16 @@ was performed using the **32** Streptococcus Agalactiae complete genomes availab
 ## Alleles were called
 for the **32** genomes using the wgMLST schema and results were analysed. 
 
-`/home/user/chewBBACA/createschema/PPanGen.py -i listcgenomes.txt --cpu 6 -o schema_seed -t Streptococcus_Agalactiae`
+`/home/user/chewBBACA/allelecall/BBACA.py -i listgenomes.txt -g listgenes.txt -o results --cpu 6 -t Streptococcus_Agalactiae`
 
+with the following run log
+
+`Starting Script at : 09:13:39-02/03/2017
+Finished Script at : 09:42:39-02/03/2017
+number of genomes: 32
+number of loci: 3129
+used this number of cpus: 6
+used a bsr of : 0.6`
 
 Paralog detection returned a set of 25 loci that were removed from further analysis.
  
@@ -16,7 +24,7 @@ Paralog detection returned a set of 25 loci that were removed from further analy
  
 A set of **1136** loci were found to be present in all the analyzed complete genomes, while **1266** loci were present in at least 95%.
 
-`/home/msilva/chewBBACA/utils/TestGenomeQuality.py -i alleleCallMatrix.tsv -n 13 -t 200 -s 5`
+`/home/user/chewBBACA/utils/TestGenomeQuality.py -i alleleCallMatrix.tsv -n 13 -t 200 -s 5`
 
 ![Genome quality testing of complete genomes](http://i.imgur.com/jyIkTfU.png)
 
