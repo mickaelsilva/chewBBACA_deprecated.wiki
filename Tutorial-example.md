@@ -15,7 +15,7 @@ number of loci: 3129
 used this number of cpus: 6  
 used a bsr of : 0.6  
 
-##Paralog detection 
+## Paralog detection 
 
 returned a set of 25 loci that were removed from further analysis.
  
