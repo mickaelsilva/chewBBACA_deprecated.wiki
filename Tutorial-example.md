@@ -82,6 +82,13 @@ cgMLST_25.tsv was uploaded to Phyloviz online and can be accessed [here](https:/
 
 
 ## Genome Quality analysis
+Since no quality control was previously performed, it is possible that some assemblies 
+here included were of lower quality. A general analysis on the assemblies show a N50 
+variation that ranges from 8055 to over 2.2M, while the number of contigs ranges between 
+1 and 553 per sample. These results made us more suspicious on how the quality of the 
+genomes may had affected the allele call results and consequently the severe drop on 
+locus present in all genomes.  
+
 As stated previously, in order to obtain a considerable comparable cgMLST profile, 
 some genomes had to be removed (62) since they presented more missing data than others. 
 In order to assess the possible reason of their poor allele call performance, two plots 
@@ -99,7 +106,7 @@ contigs over 10k bp
 ![Genome Analysis 2](http://i.imgur.com/fabxi0Z.png)
 
 At first sight, most of the removed genomes (57) were located on the lower number of 
-bp/N50 (Genome Analysis) and the higher number of contigs (Genome Analysis 2)
+bp/N50 (fig.2) and the higher number of contigs (fig.3)
 
 The remaining 5 genomes were individually checked :
  
