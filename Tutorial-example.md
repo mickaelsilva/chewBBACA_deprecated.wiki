@@ -77,5 +77,35 @@ We selected the results at threshold 25 for further analysis as it presented a s
 
 `/home/user/chewBBACA/utils/Extract_cgAlleles.py -i Concatenated_AlleleCallMatrix.tsv -o cgMLST_25.tsv -g RemovedGenomes_25.txt`
 
-
+## Minimum Spanning Tree
 cgMLST_25.tsv was uploaded to Phyloviz online and can be accessed [here](https://online.phyloviz.net/main/dataset/share/cfab1610a3ca3a80cf9c139e436ce741fc5fa29dcc5aeb39880254918f434343fa72f1274af2f7d60c332be5e6c052d4e23a5b5daa60c02e6cd7ecb26f4e746b8a78ee5882f1a65b586967bc014243503fa981458bd5bfb9cf0f145ab41656ad)
+
+
+## Genome Quality analysis
+As stated previously, in order to obtain a considerable comparable cgMLST profile, 
+some genomes had to be removed (62) since they presented more missing data than others. 
+In order to assess the possible reason of their poor allele call performance, two plots 
+were built. The removed genomes were then highlighted and dashed lines linking the same 
+genomes annotations. 
+
+The first plot representing the total number of bp on contigs with a size over 
+10k bp and the N50 of all assemblies, sorted by decreasing values
+
+![Genome Analysis](http://i.imgur.com/I0fNqtd.png)
+
+The second plot representing the total number of contigs and the number of 
+contigs over 10k bp
+
+![Genome Analysis 2](http://i.imgur.com/fabxi0Z.png)
+
+At first sight, most of the removed genomes (57) were located on the lower number of 
+bp/N50 (fig.2) and the higher number of contigs (fig.3)
+
+The remaining 5 genomes were individually checked :
+ 
+    1- GCA_000186445.1 - 21 contigs but only 1 is above 10k (Scaffold with lot of N ,134 real contigs)
+    2- GCA_000221325.2 - NCBI curated it out of RefSeq for having a genome length too large
+    3- GCA_000427055.1 - NCBI curated it out of RefSeq for having many frameshifted proteins
+    4- GCA_000289455.1 - No ST found...
+    5- GCA_000288835.1 - NCBI curated it out of RefSeq for having many frameshifted proteins
+
