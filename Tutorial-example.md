@@ -1,5 +1,6 @@
 ## Schema creation 
-was performed using the **32** Streptococcus Agalactiae complete genomes available at NCBI, resulting in a wgMLST schema of **3129 loci**.
+was performed using the **32** Streptococcus Agalactiae complete genomes available at NCBI,
+ resulting in a wgMLST schema of **3129 loci**.
 
 `/home/user/chewBBACA/createschema/PPanGen.py -i listcgenomes.txt --cpu 6 -o schema_seed -t Streptococcus_Agalactiae`
 
@@ -38,8 +39,12 @@ A set of **1136** loci were found to be present in all the analyzed complete gen
 ![Genome quality testing of complete genomes](http://i.imgur.com/jyIkTfU.png)
 
 
-
-All other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016 ) and analyzed with [MLST](https://github.com/tseemann/mlst) in order to exclude possible mislabeled samples as Streptococcus Agalactiae. A total of 682 genomes were downloaded being two detected as being a different species/contamination and removed from the analysis. Allele call was performed on the remaining 680 genomes using the 1266 loci for schema validation. Paralog detection found no paralog loci.
+## Enriching the dataset analysis
+with other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016 ) 
+and analyzed with [MLST](https://github.com/tseemann/mlst) in order to exclude possible mislabeled 
+samples as Streptococcus Agalactiae. A total of **682 genomes** were downloaded being two detected 
+as being a different species/contamination and removed from the analysis. 
+Allele call was performed on the remaining 680 genomes using the **1266 loci** for schema validation. Paralog detection found no paralog loci.
 
 
 ```/home/user/chewBBACA/allelecall/BBACA.py -i listgenomes.txt -g listgenes.txt -o results --cpu 6 -t Streptococcus_Agalactiae```
@@ -59,11 +64,18 @@ The matrix with the cgMLST alleles called for the complete genomes was extracted
 ```/home/user/chewBBACA/utils/Extract_cgAlleles.py -i alleleCallMatrix.tsv -o cgMLST.tsv```
 
 
-While the presence of locus in 95% of genomes remains constant at around 1200 using all or most of the genomes (90%), the number of locus present in all genomes is very low (36) and presents some variation when some specific genomes are removed from the analysis.
-We selected the results at threshold 25 for further analysis as it presented a significant loci presence in 95% of genomes change (+50 loci) and an acceptable loci presence in all considered genomes (650 genomes/439 loci). 
-
+While the presence of locus in 95% of genomes remains constant at around **1200** loci,considering all 
+or most of the genomes (90%<x<100%), the number of loci present in all genomes is very low (36) and presents some variation when some specific genomes are removed from the analysis.
 
 `/home/user/chewBBACA/utils/TestGenomeQuality.py -i Concatenated_AlleleCallMatrix.tsv -n 13 -t 300 -s 5`
 
 ![Genome quality testing of all genomes](http://i.imgur.com/jlTV2vg.png)
 
+We selected the results at threshold 25 for further analysis as it presented a significant
+ loci presence in 95% of genomes change (+50 loci) and an acceptable loci 
+ presence in all considered genomes (650 genomes/439 loci). 
+
+`/home/user/chewBBACA/utils/Extract_cgAlleles.py -i Concatenated_AlleleCallMatrix.tsv -o cgMLST_25.tsv -g RemovedGenomes_25.txt`
+
+
+cgMLST_25.tsv was uploaded to Phyloviz online and can be accessed [here](https://online.phyloviz.net/main/dataset/share/cfab1610a3ca3a80cf9c139e436ce741fc5fa29dcc5aeb39880254918f434343fa72f1274af2f7d60c332be5e6c052d4e23a5b5daa60c02e6cd7ecb26f4e746b8a78ee5882f1a65b586967bc014243503fa981458bd5bfb9cf0f145ab41656ad)
