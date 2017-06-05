@@ -28,7 +28,7 @@ Run on intel core i7 with:
  
 returned a set of 25 loci that were removed from further analysis.
 
-`/home/user/chewBBACA/utils/RemoveGenes.py -i results_alleles.txt -g listGenes2Remove.txt`
+`/home/user/chewBBACA/utils/RemoveGenes.py -i results_alleles.txt -g listGenes2Remove.txt -o alleleCallMatrix.tsv`
 
  
 A set of **1136** loci were found to be present in all the analyzed complete genomes, while **1266** loci were present in at least 95%.
@@ -36,6 +36,7 @@ A set of **1136** loci were found to be present in all the analyzed complete gen
 `/home/user/chewBBACA/utils/TestGenomeQuality.py -i alleleCallMatrix.tsv -n 13 -t 200 -s 5`
 
 ![Genome quality testing of complete genomes](http://i.imgur.com/jyIkTfU.png)
+
 
 
 All other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016 ) and analyzed with [MLST](https://github.com/tseemann/mlst) in order to exclude possible mislabeled samples as Streptococcus Agalactiae. A total of 682 genomes were downloaded being two detected as being a different species/contamination and removed from the analysis. Allele call was performed on the remaining 680 genomes using the 1266 loci for schema validation. Paralog detection found no paralog loci.
@@ -52,4 +53,17 @@ Run on intel core i7 with:
     used this number of cpus: 6
     used a bsr of : 0.6
 
-asd
+The matrix with the cgMLST alleles called for the complete genomes was extracted (from the wgMLST matrix) to concatenate with the allele matrix result, for further analysis
+
+
+```/home/user/chewBBACA/utils/Extract_cgAlleles.py -i alleleCallMatrix.tsv -o cgMLST.tsv```
+
+
+While the presence of locus in 95% of genomes remains constant at around 1200 using all or most of the genomes (90%), the number of locus present in all genomes is very low (36) and presents some variation when some specific genomes are removed from the analysis.
+We selected the results at threshold 25 for further analysis as it presented a significant loci presence in 95% of genomes change (+50 loci) and an acceptable loci presence in all considered genomes (650 genomes/439 loci). 
+
+
+`/home/user/chewBBACA/utils/TestGenomeQuality.py -i Concatenated_AlleleCallMatrix.tsv -n 13 -t 300 -s 5`
+
+![Genome quality testing of all genomes](http://i.imgur.com/jlTV2vg.png)
+
