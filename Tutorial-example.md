@@ -99,7 +99,7 @@ contigs over 10k bp
 ![Genome Analysis 2](http://i.imgur.com/fabxi0Z.png)
 
 At first sight, most of the removed genomes (57) were located on the lower number of 
-bp/N50 (fig.2) and the higher number of contigs (fig.3)
+bp/N50 (Genome Analysis) and the higher number of contigs (Genome Analysis 2)
 
 The remaining 5 genomes were individually checked :
  
