@@ -25,7 +25,7 @@ Run on intel core i7 with:
 
 ## Paralog detection 
 
-`/home/user/chewBBACA/utils/ParalogPrunning.py -i ./results/results_20170207T144644/results_contigsInfo.txt`
+`/home/user/chewBBACA/utils/ParalogPrunning.py -i ./results/results_20170207T144644/results_contigsInfo.tsv`
  
 returned a set of 25 loci that were removed from further analysis.
 
