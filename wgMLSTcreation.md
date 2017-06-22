@@ -1,7 +1,7 @@
 ### 2. wgMLST schema creation
 **Define your pan genome schema based on a set of genomes:**
 
-`PPanGen.py -i listGenomes -o OutputFolderName --cpu 4`
+`chewBBACA.py CreateSchema -i listGenomes -o OutputFolderName --cpu 4`
 
 **Parameters**
 
@@ -12,6 +12,10 @@
 `--cpu` Number of cpus to use
 
 `--bsr` (Optional) Minimum BSR for locus similarity. Default at 0.6. 
+
+`-t` (Optional) taxon to use for prodigal training input
+
+`-l` minimum locus lenght (removes any loci with length equal or less the specified value)
 
 **Outputs:** 
 
@@ -26,13 +30,11 @@ One fasta file per gene in the `-o`directory that is created in the dir where th
 
 `-i`  Input file with concatenated gene sequences
 
-`-l` minimum locus lenght (removes any loci with length equal or less the specified value
+`-l` minimum locus lenght (removes any loci with length equal or less the specified value)
 
 `--cpu` (optional) number of cpus to use for BLAST, will work for the latest BLAST releases
 
 `--bsr` (Optional) Minimum BSR for locus similarity. Default at 0.6. 
-
-`-t` (Optional) taxon to use for prodigal training input
 
 
 **Input file definition:**
@@ -41,7 +43,7 @@ One fasta file per gene in the `-o`directory that is created in the dir where th
 
 **Outputs:** 
 
-One fasta file per gene in the `schema_seed/`directory that is created in the dir where the files are found. The fasta file names are the given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create the fasta file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
+One fasta file per gene in the `schema_seed/`directory that is created in the dir where the files are found. The fasta file names are the given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create the fasta file named  `gi_193804931_gb_AE005672.3_2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
-The script creates a selection of unique loci present in the input file. Firstly, it removes genes that are substring of larger genes (i.e. the CDS are identical but  are annotated with different start codons) and genes with DNA sequences smaller than chosen in the `-g` parameter. 
+The script creates a selection of unique loci present in the input file. First, it removes genes that are substring of larger genes (i.e. the CDS are identical but  are annotated with different start codons) and genes with DNA sequences smaller than chosen in the `-g` parameter. 
 The second step is grouping all the genes by BLASTIng all the genes against each other. Pairwise gene comparisons with Blast Score Ratio (BSR) greater than 0.6 are considered alleles of the same locus and the allele with larger gene length is kept in the list.
