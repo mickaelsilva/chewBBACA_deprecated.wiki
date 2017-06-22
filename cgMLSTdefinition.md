@@ -42,7 +42,7 @@ Usefull to determine a core genome and remove genomes that may have technical is
 Usage:
 
 
-	% TestGenomeQuality.py -i out.txt -n 12 -t 250
+	% chewBBACA.py TestGenomeQuality -i out.txt -n 12 -t 250
 	
 `-i` raw output file from an allele calling
 
@@ -52,7 +52,8 @@ Usage:
 
 The output consists in a set of plots per iteration and a removedGenomes.txt file where its informed of which genomes are removed per threshold when it reaches a stable point (no more genomes are removed)
 
-Example of an output can be seen [here] (http://i.imgur.com/uQDNNkb.png) . This examples uses an original set of 1042 genomes and a scheme of 5266 loci, using a parameter `-n` of 12 and `-t` of 300.
+Example of an output can be seen [here] (http://i.imgur.com/jlTV2vg.png) . This examples uses an 
+original set of 714 genomes and a scheme of 3266 loci, using a parameter `-n 12`,`-s 5` and `-t 300`.
 
  **4.3 Creating a clean allelic profile for PHYLOViZ** 
  
@@ -61,11 +62,11 @@ Clean an alleles.txt raw output file from an allele calling to a phyloviz readab
 
 Basic usage:
 
-	% Extract_cgAlleles.py -i Alleles.txt -o cleanedOutput.txt -r removeLocusList.txt -g removeGenomesList.txt
+	% chewBBACA.py ExtractCgMLST -i rawDataToClean.tsv -o output_folders`
 	
 `-i` raw output file from an allele calling
 
-`-o` path/name of the clean file
+`-o` output folder (created by the script if non existant)
 
 `-r` (optional) list of genes to remove, one per line, advised to use the detected overrepresented genes from ParalogPrunning.py
 
