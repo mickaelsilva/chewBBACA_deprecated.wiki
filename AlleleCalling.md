@@ -2,12 +2,12 @@
 
 Having defined the wgMLST schema with one allele per locus, we can proceed to use it to call alleles on the target genomes.  The command is the following:
 
-	% BBACA.py -i listGenomes.txt -g listGenes.txt -o Results --cpu 3 
+	% chewBBACA.py Allelecall -i genomes/ -g genes/ -o Results --cpu 3 
 
 **Parameters** 
-`-i` file containing the path to the list of genomes. One file path (must be full path) to any fasta/multifasta file containing all the complete or draft genomes you want to call alleles for.
+`-i` Folder containing the genomes. Alternatively a file containing the path to the list of genomes. One file path (must be full path) to any fasta/multifasta file containing all the complete or draft genomes you want to call alleles for.
 
-`-g` file containing the path to the list of alleles
+`-g` Folder containing the genes to call. file containing the path to the list of alleles
 
 `-o` prefix for the output files. ID for the allele call run
 
@@ -19,14 +19,13 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 `--bsr` BSR minimum value (optional). Default value is 0.6.
 
-`--so` Split output files by sample (optional). Default is all results concatenated.
-
 `--fc` Force continue (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fc the program will force the resuming with no prompting.
 
 `-t` (Optional) taxon to use for prodigal training input
+
 Using a SLURM HPC (single node only) by  srun  
 
-`srun -c 62 --mem 50G BBACA.py -i listgenomes.txt -g listgenes.txt -o OutPrefix --cpu 62`
+`srun -c 62 --mem 50G chewBBACA.py Allelecall -i listgenomes.txt -g listgenes.txt -o OutPrefix --cpu 62`
 
 **Note:** If by some reason the process is interrupted (server crash, etc), running the command line with the same inputs  will display the option to resume the  allele call, avoiding lost computing time.   
 
@@ -36,6 +35,8 @@ Using a SLURM HPC (single node only) by  srun
 ./< outPrefix >_< datestamp>/< outPrefix >_statistics.txt
 ./< outPrefix >_< datestamp>/< outPrefix >_contigsInfo.txt
 ./< outPrefix >_< datestamp>/< outPrefix >_Alleles.txt 
+./< outPrefix >_< datestamp>/logging_info.txt 
+./< outPrefix >_< datestamp>/RepeatedLoci.txt
 ```
 An abridged example `./< outPrefix >_< datestamp>/< outPrefix >_statistics.txt` file:
 
@@ -77,3 +78,12 @@ NC_017162.fna	gi|384129960|ref|NC_017162.1|&967461-968292&+	LNF
 NC_011586.fna	gi|213155370|ref|NC_011586.1|&997690-998521&+	LNF
 NC_011595.fna	gi|215481761|ref|NC_011595.1|&2897154-2897985&-	LNF
 ```
+An abridged example of an output file for `< outPrefix >_< datestamp>/RepeatedLoci.txt` :
+
+gene	PC	NDC
+gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	1	0
+gi_126640115_ref_NC_009085.1_:103903-104649.fasta	1	0
+
+The column headers stand for:
+* PC -Paralog Count - number of times a CDS on this locus as been found in another locus
+* NDC - Non Determined Locus count -  Number of times the alleles the target locus was not exact match to an allele  (EXC) or a new inferred allele (INF). (i.e. locus can be a LNF, PLOT, NIPH, ASM, ALM). It helps to decide towards excluding the locus if this number is also large.  
