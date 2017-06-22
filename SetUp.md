@@ -40,6 +40,7 @@ Other dependencies:
 All the subdirectories in the chewBBACA dir  must be on the PATH if you want to be able to access the scripts from any dir. Replace the `<install_dir>` with the full path to chewBBACA instalation directory
 
 ```
+export PATH="<install_dir>/chewBBACA/:$PATH"
 export PATH="<install_dir>/chewBBACA/utils/:$PATH"
 export PATH="<install_dir>/chewBBACA/allelecall/:$PATH"
 export PATH="<install_dir>/chewBBACA/createschema/:$PATH"
