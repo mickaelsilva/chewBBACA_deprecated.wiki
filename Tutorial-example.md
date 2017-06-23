@@ -1,5 +1,5 @@
 ## Schema creation 
-was performed using the **32** _Streptococcus agalactia_e complete genomes available at NCBI,
+was performed using the **32** _Streptococcus agalactiae_ complete genomes available at NCBI,
  resulting in a wgMLST schema of **3129 loci**.
 
 `/home/user/chewBBACA/createschema/PPanGen.py -i listcgenomes.txt --cpu 6 -o schema_seed -t Streptococcus_Agalactiae`
