@@ -9,17 +9,17 @@
 
 `-o` prefix for the output folder for the schema, chewBBACA ready
 
-`--cpu` Number of cpus to use
+`--cpu` Number of CPUs to use
 
-`--bsr` (Optional) Minimum BSR for locus similarity. Default at 0.6. 
+`--bsr` (Optional) Minimum BSR for locus similarity. Default set to 0.6. 
 
 `-t` (Optional) taxon to use for prodigal training input
 
-`-l` minimum locus lenght (removes any loci with length equal or less the specified value)
+`-l` minimum locus length (removes any loci with length equal or less the specified value). Default set to 200nt.
 
 **Outputs:** 
 
-One fasta file per gene in the `-o`directory that is created in the dir where the files are found. The fasta file names are the given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create the fasta file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
+One FASTA file per gene in the `-o`directory that is created in the dir where the files are found. The fasta file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
 ----------
 **Or create a wgMLST schema from a set of pre-determined annotated genomes. The command is the following:**
