@@ -4,18 +4,19 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 	% chewBBACA.py Allelecall -i genomes/ -g genes/ -o Results --cpu 3 
 
-**Parameters** 
-`-i` Folder containing the genomes. Alternatively a file containing the path to the list of genomes. One file path (must be full path) to any fasta/multifasta file containing all the complete or draft genomes you want to call alleles for.
+**Parameters**
+
+`-i` Folder containing the genomes. Alternatively a file containing the path to the list of genomes. One file path (must be full path) to any FASTA/multiFASTA file containing all the complete or draft genomes you want to call alleles for.
 
 `-g` Folder containing the genes to call. file containing the path to the list of alleles
 
 `-o` prefix for the output files. ID for the allele call run
 
-`--cpu` Number of cpus to use
+`--cpu` Number of CPUs to use
 
-`-v`,`--verbose`  verbose mode(optional). Provides more output of the run.
+`-v`,`--verbose`  verbose mode (optional). Provides more output of the run.
 
-`-b` Blastp full path (optional). In case of slurm system BLAST version being outdated it may be hard to use a different one, use this option using the full path of the blastp executable
+`-b` Blastp full path (optional). In case of working in a slurm system BLAST with an outdated version it may be difficult to install a different version. Use this option to provide the full path of the appropriate blastp executable to be used.
 
 `--bsr` BSR minimum value (optional). Default value is 0.6.
 
@@ -27,7 +28,7 @@ Using a SLURM HPC (single node only) by  srun
 
 `srun -c 62 --mem 50G chewBBACA.py Allelecall -i listgenomes.txt -g listgenes.txt -o OutPrefix --cpu 62`
 
-**Note:** If by some reason the process is interrupted (server crash, etc), running the command line with the same inputs  will display the option to resume the  allele call, avoiding lost computing time.   
+**Note:** If by some reason the process is interrupted (server crash, etc), running the command line with the same inputs  will display the option to resume the allele call picking up where the software left off and avoiding losing computing time.   
 
 
 **Outputs files**:
@@ -50,13 +51,13 @@ The column headers stand for:
 * EXC - allele has exact match (100% identity)
 * INF - infered allele with prodigal
 * LNF - locus not found
-* PLOT - locus on the tip of the contig (partial match)
-* NIPH - Non informative paralogous hit . Two or more BLAST matches with BSR>0.6 for the protein, indicate that the locus could have paralogous and should be removed from the analysis. A high number of NIPH may also indicate a poor assembled genome, with a high number of smaller contigs.
+* PLOT - possible locus on the tip of a contig (partial match)
+* NIPH - Non-informative paralogous hit . Two or more BLAST matches with BSR>0.6 for the protein. This is taken to indicate that the locus could have paralogous copies in the genomes and should be removed from the analysis due to the potential presence of multiple alleles in the same genome. These may represent multiple copies of the same gene in the genome (for instance, occurring when there are multiple copies of the same mobile genetic element - MGE - in the genome - see NIPHEM). A high number of NIPH may also indicate a poorly assembled genome, with a high number of smaller contigs.
 * NIPHEM - same as NIPH but with exact matches.
-* ALM - allele 20% larger than locus size mode (match CDS lenght> locus mode length + locus mode length * 0.2)
-* ASM - allele 20% smaller than locus size mode (match CDS lenght < locus mode length - locus mode length * 0.2)
+* ALM - allele 20% larger than locus size mode (match CDS length> locus mode length + locus mode length * 0.2)
+* ASM - allele 20% smaller than locus size mode (match CDS length < locus mode length - locus mode length * 0.2)
 
-The ALM and ASM control for the fact that, for the majority of the loci the allele lengths are quite conserved. However some loci can have larger variation in allele length and those should be manually curated.
+The ALM and ASM impose a size variation limit since in the majority of loci the allele lengths are quite conserved. However, some loci can have larger variation in allele length and those should can be manually curated.
 
 
 An abridged example of an output file for `< outPrefix >_< datestamp>/< outPrefix >_Alleles.txt`  with only two loci:
@@ -86,4 +87,4 @@ gi_126640115_ref_NC_009085.1_:103903-104649.fasta	1	0
 
 The column headers stand for:
 * PC -Paralog Count - number of times a CDS on this locus as been found in another locus
-* NDC - Non Determined Locus count -  Number of times the alleles the target locus was not exact match to an allele  (EXC) or a new inferred allele (INF). (i.e. locus can be a LNF, PLOT, NIPH, ASM, ALM). It helps to decide towards excluding the locus if this number is also large.  
+* NDC - Non-Determined Locus count -  Number of times the alleles the target locus was not exact match to an allele  (EXC) or a new inferred allele (INF). (i.e. locus can be a LNF, PLOT, NIPH, ASM, ALM). It helps to decide towards excluding the locus if this number is also large.  
