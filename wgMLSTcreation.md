@@ -1,4 +1,4 @@
-### 2. wgMLST schema creation
+### 2. Schema Creation
 **Define your pan genome schema based on a set of genomes:**
 
 `chewBBACA.py CreateSchema -i listGenomes -o OutputFolderName --cpu 4`
