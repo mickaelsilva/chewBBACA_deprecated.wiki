@@ -65,5 +65,5 @@ The second step is grouping all the genes by performing BLAST of all genes again
 
 
 
-[comment]: <> (It is the iterative pairwise comparison ? )Explain better
+[comment]: <> (It is the iterative pairwise comparison ? Explain better)
 
