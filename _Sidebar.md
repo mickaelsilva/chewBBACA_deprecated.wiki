@@ -6,6 +6,10 @@
 1. [Schema Creation](SchemaCreation)
  * Create the schema based on genomes
  * Create the schema based on annotated genomes
+2. [Schema Validation](SchemaValidation)
+
+3. [Allele Calling](AlleleCalling)
+
 3. [Allele call using the wgMLST schema](AlleleCalling)
 4. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
  * 4.1 Detect possible paralog loci
