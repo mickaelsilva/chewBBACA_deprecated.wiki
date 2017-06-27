@@ -1,6 +1,6 @@
-### 1. Setting up chewBBACA
+### 0. Setting up chewBBACA
 
-**1.1 Installing chewBBACA**
+**0.1 Installing chewBBACA**
 
 To install chewBBACA, simply select the directory where you want it to be installed and run the following command:
 
@@ -35,7 +35,7 @@ Other dependencies:
 * BLAST 2.5.0+ ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.5.0/
 * [Prodigal 2.6.0 ](https://github.com/hyattpd/prodigal/releases/) or above
 
-**1.2 PATH settings for chewBBACA**
+**0.2 PATH settings for chewBBACA**
 
 All the subdirectories in the chewBBACA dir  must be on the PATH if you want to be able to access the scripts from any dir. Replace the `<install_dir>` with the full path to chewBBACA instalation directory
 
@@ -46,7 +46,7 @@ export PATH="<install_dir>/chewBBACA/allelecall/:$PATH"
 export PATH="<install_dir>/chewBBACA/createschema/:$PATH"
 export PATH="<install_dir>/SchemaEvaluator/:$PATH"
 ```
-**1.3 Folder structure**
+**0.3 Folder structure**
 
 *This step is optional and is directed to users without much experience in running scripts.*
 We suggest that  for each analysis for a given schema, chewBBACA should be run in a directory (chewbacca_wrkDIR) containing the following directory structure: 
