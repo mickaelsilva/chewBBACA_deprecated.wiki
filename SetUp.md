@@ -63,3 +63,8 @@ In `.../chewbacca_wrkDIR/schema ` will contain a FASTA file with all the alleles
 [comment]: <> (Explain prototypes in the previous section)
 
  These files will be named "< gene >_short.fasta" with < gene > matching the filenames in `.../chewbacca_wrkDIR/schema`. All auxiliary temporary files will be contained in the `.../chewbacca_wrkDIR/schema ` on the folder "temp".
+
+## 0.5 Other important notes 
+
+ - All the referenced lists of files *must contain full path* for the files.
+ - Make sure that your fasta files are UNIX format. If they were created in Linux or MacOS systems they should be in the correct format, but if they were created in Windows systems , you should do a a quick conversion using for example [dos2unix](http://linuxcommand.org/man_pages/dos2unix1.html).
