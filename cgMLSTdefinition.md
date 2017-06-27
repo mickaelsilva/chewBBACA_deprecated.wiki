@@ -81,3 +81,6 @@ Basic usage:
 `-r` (optional) list of genes to remove, one per line, advised to use the detected overrepresented genes from ParalogPrunning.py
 
 `-g` (optional) list of genomes to remove, one per line, advised to use genomes that perform worst on statistics or use the result from the testGenomeQuality script
+
+[comment]: <> (rawDataToClean.tsv should be the name previously shown as the output)
+
