@@ -53,6 +53,10 @@ Using a slurm HPC (single node only) using srun command
 ./< outPrefix >_< datestamp>/logging_info.txt 
 ./< outPrefix >_< datestamp>/RepeatedLoci.txt
 ```
+
+[comment]: <> (Date stamp or output dir selected? What happens with resume?  ) 
+
+
 An abridged example `./< outPrefix >_< datestamp>/< outPrefix >_statistics.txt` file:
 
 ```
@@ -62,14 +66,28 @@ NC_011586.fna	1563	1697	1809	0	116	6	75
 ```
 
 The column headers stand for:
-* EXC - allele has exact match (100% identity)
-* INF - infered allele with prodigal
-* LNF - locus not found
+* EXC - allele has exact match (100% identity) in the list of previously identified alleles
+* INF - inferred allele with prodigal
+
+[comment]: <> (Expand this explanation: Add figure ) 
+
+
+* LNF - locus not found 
+
+[comment]: <> (BSR below threshold ) 
+
 * PLOT - possible locus on the tip of a contig (partial match)
+
+[comment]: <> (Expand this explanation: Add figure ) 
+
 * NIPH - Non-informative paralogous hit . Two or more BLAST matches with BSR>0.6 for the protein. This is taken to indicate that the locus could have paralogous copies in the genomes and should be removed from the analysis due to the potential presence of multiple alleles in the same genome. These may represent multiple copies of the same gene in the genome (for instance, occurring when there are multiple copies of the same mobile genetic element - MGE - in the genome - see NIPHEM). A high number of NIPH may also indicate a poorly assembled genome, with a high number of smaller contigs.
+
 * NIPHEM - same as NIPH but with exact matches.
-* ALM - allele 20% larger than locus size mode (match CDS length> locus mode length + locus mode length * 0.2)
-* ASM - allele 20% smaller than locus size mode (match CDS length < locus mode length - locus mode length * 0.2)
+
+* ALM - allele 20% larger than locus size mode (match CDS length> locus mode length + locus mode length * 0.2) to the currently identified set of alleles for a given locus
+* ASM - allele 20% smaller than locus size mode (match CDS length < locus mode length - locus mode length * 0.2) to the currently identified set of alleles for a given locus
+
+[comment]: <> (Expand this explanation: Add figure add explanation below . Can we change this threshold?) 
 
 The ALM and ASM impose a size variation limit since in the majority of loci the allele lengths are quite conserved. However, some loci can have larger variation in allele length and those should can be manually curated.
 
@@ -79,11 +97,14 @@ An abridged example of an output file for `< outPrefix >_< datestamp>/< outPrefi
 ```
 FILE	gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	gi_126640115_ref_NC_009085.1_:103903-104649.fasta	
 NC_017162.fna	INF-2	LNF
-NC_011586.fna	INF-3	LNF
+NC_011586.fna	INF-3	2
 NC_011595.fna	3	LNF
+NC_011599.fna	1	1
 ```
 
-The first column has the filename for which the allele call was performed. The table headers have the filenames of files where the alleles are stored for each loci. (**TODO @JAC** : explain output result )
+The first column has the filename for which the allele call was performed. The table headers have the filenames of files where the alleles are stored for each loci. 
+
+[comment]: <> (**TODO @JAC** : explain output result check new data added to last lines and make it congruent with results below )
  
 An abridged example of an output file for `< outPrefix >_< datestamp>/< outPrefix >_contigsInfo.txt`  with only two loci:
 
@@ -93,12 +114,19 @@ NC_017162.fna	gi|384129960|ref|NC_017162.1|&967461-968292&+	LNF
 NC_011586.fna	gi|213155370|ref|NC_011586.1|&997690-998521&+	LNF
 NC_011595.fna	gi|215481761|ref|NC_011595.1|&2897154-2897985&-	LNF
 ```
+
+[comment]: <> (**TODO @JAC** : explain output result )
+
 An abridged example of an output file for `< outPrefix >_< datestamp>/RepeatedLoci.txt` :
 
 gene	PC	NDC
 gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	1	0
 gi_126640115_ref_NC_009085.1_:103903-104649.fasta	1	0
 
+[comment]: <> (**TODO @JAC** : explain output result )
+
 The column headers stand for:
 * PC -Paralog Count - number of times a CDS on this locus as been found in another locus
 * NDC - Non-Determined Locus count -  Number of times the alleles the target locus was not exact match to an allele  (EXC) or a new inferred allele (INF). (i.e. locus can be a LNF, PLOT, NIPH, ASM, ALM). It helps to decide towards excluding the locus if this number is also large.  
+
+[comment]: <> (EXplain better. Maybe a figure?  )
