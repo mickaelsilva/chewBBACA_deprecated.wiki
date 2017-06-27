@@ -3,7 +3,7 @@
  * 1.1 Installing chewBBACA
  * 1.2 PATH settings for chewBBACA
  * 1.3 Folder structure
-1. [Schema Creation](2.%20Schema%20 Creation)
+1. [Schema Creation](SchemaCreation)
  * Create the schema based on genomes
  * Create the schema based on annotated genomes
 3. [Allele call using the wgMLST schema](AlleleCalling)
