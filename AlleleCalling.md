@@ -10,15 +10,20 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 `-g` Folder containing the genes to call. file containing the path to the list of alleles
 
+[comment]: <> (File ?? )
+
 `-o` prefix for the output files. ID for the allele call run
+
+[comment]: <> (ID for the allele call run ? Output directory name ) 
 
 `--cpu` Number of CPUs to use
 
 `-v`,`--verbose`  verbose mode (optional). Provides more output of the run.
 
-`-b` Blastp full path (optional). In case of working in a slurm system BLAST with an outdated version it may be difficult to install a different version. Use this option to provide the full path of the appropriate blastp executable to be used.
+`-b` blastp full path (optional). In case of using a slurm system with an outdated version of BLAST it may be difficult to install a different version. Use this option to provide the full path of the appropriate blastp executable to be used.
 
 `--bsr` BSR minimum value (optional). Default value is 0.6.
+
 
 `--fc` Force continue (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fc the program will force the resuming with no prompting.
 
