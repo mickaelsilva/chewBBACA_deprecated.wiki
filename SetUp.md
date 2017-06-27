@@ -56,4 +56,8 @@ We suggest that  for each analysis for a given schema, chewBBACA should be run i
     .../chewbacca_wrkDIR/schema
 ```
 the `.../chewbacca_wrkDIR/genomes` dir will contain the FASTA files with the genomes to be analysed (complete or draft genomes).
-In `.../chewbacca_wrkDIR/schema ` will contain a FASTA file with all the alleles for each locus. This directory will also contain a subdir named ` .../chewbacca_wrkDIR/schema/short ` with a FASTA file with the more divergent alleles of each locus to be used in the BLAST step of the allele call. These files will be named "< gene >_short.fasta" with < gene > matching the filenames in `.../chewbacca_wrkDIR/schema`. All auxiliary temporary files will be contained in the `.../chewbacca_wrkDIR/schema ` on the folder "temp".
+In `.../chewbacca_wrkDIR/schema ` will contain a FASTA file with all the alleles for each locus. This directory will also contain a subdir named ` .../chewbacca_wrkDIR/schema/short ` with a FASTA file with the more divergent alleles of each locus to be used in the BLAST step of the allele call.
+
+[comment]: <> (Explain prototypes in the previous section)
+
+ These files will be named "< gene >_short.fasta" with < gene > matching the filenames in `.../chewbacca_wrkDIR/schema`. All auxiliary temporary files will be contained in the `.../chewbacca_wrkDIR/schema ` on the folder "temp".
