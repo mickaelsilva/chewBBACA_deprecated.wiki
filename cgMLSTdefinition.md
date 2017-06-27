@@ -1,5 +1,7 @@
 ### 4. Selecting a cgMLST schema from the wgMLST schema 
 
+[comment]: <> (Repeated from the end of allele callinng?)
+
 **4.1 Detect possible paralog loci**
 
 1. Run the `ParalogPrunning.py.` script using `contigsInfo.txt` output.
