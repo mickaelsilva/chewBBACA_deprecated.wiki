@@ -63,9 +63,11 @@ The output consists in a set of plots per iteration and a removedGenomes.txt fil
 Example of an output can be seen [here] (http://i.imgur.com/jlTV2vg.png) . This examples uses an 
 original set of 714 genomes and a scheme of 3266 loci, using a parameter `-n 12`,`-s 5` and `-t 300`.
 
+[comment]: <> (Move from imgur to github? add interactive plotly? USe the tutorial example ?  )
+
  **4.3 Creating a clean allelic profile for PHYLOViZ** 
  
-Clean an alleles.txt raw output file from an allele calling to a phyloviz readable file. Keep the locus with only Exact matches or new alleles found for all genomes.
+Clean an alleles.txt raw output file from an allele calling to a PHYLOViZ readable file. Keep the locus with only Exact matches or new alleles found for all genomes.
 
 
 Basic usage:
