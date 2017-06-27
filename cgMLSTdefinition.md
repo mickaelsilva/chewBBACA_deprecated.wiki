@@ -35,11 +35,12 @@ Both locus presented had an exact match or an infered allele for one genome, whi
 
 
 
+[comment]: <> (Move 4.2 to the Schema evaluation Create new section corresponding to the module)
+
 
 **4.2 Evaluate wgMLST call quality per genome**
 
-
-Usefull to determine a core genome and remove genomes that may have technical issues. The algorithm description is the following:
+Useful to determine a core genome and remove genomes that may have technical issues. The algorithm description is the following:
 
 1. For each allelic profile generated for a draft genome , let *nl* be the number of loci that are not present in the allelic profile but are present in 95%  or more of the remaining allelic profiles ; Total number of genomes to be considered is recalculated each time any genome is removed by the exclusion threshold.
 2. For and exclusion threshold (*et*) remove all allelic profiles that have *nl* > *et*. If no allelic profiles are removed, proceed to Step 4;
