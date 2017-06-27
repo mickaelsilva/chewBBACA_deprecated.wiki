@@ -24,16 +24,25 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 `--bsr` BSR minimum value (optional). Default value is 0.6.
 
+[comment]: <> (for allele identification . Link to BSR explanation below ) 
 
 `--fc` Force continue (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fc the program will force the resuming with no prompting.
 
+[comment]: <> (correct the sentence) 
+
 `-t` (Optional) taxon to use for prodigal training input
 
-Using a SLURM HPC (single node only) by  srun  
+[comment]: <> (Link to prodigal part) 
+
+
+Using a slurm HPC (single node only) using srun command  
 
 `srun -c 62 --mem 50G chewBBACA.py Allelecall -i listgenomes.txt -g listgenes.txt -o OutPrefix --cpu 62`
 
 **Note:** If by some reason the process is interrupted (server crash, etc), running the command line with the same inputs  will display the option to resume the allele call picking up where the software left off and avoiding losing computing time.   
+
+[comment]: <> (Simplify and find new place for this sentence) 
+
 
 
 **Outputs files**:
