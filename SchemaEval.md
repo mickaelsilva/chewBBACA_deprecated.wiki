@@ -1,3 +1,6 @@
+[comment]: <> (Super incomplete)
+
+
 #Validate Schema
 
 Analyze your alleles for a set of parameters, taking special consideration on the allele CDS and the allele sizes per gene/locus
