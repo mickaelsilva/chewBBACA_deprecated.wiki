@@ -2,7 +2,8 @@
 
 **0.1 Installing chewBBACA**
 
-To install chewBBACA, simply select the directory where you want it to be installed and run the following command:
+To install chewBBACA, simply select the directory where you want it to be installed and use [git](https://git-scm.com/)
+ to get the code:
 
 ```
  git clone https://github.com/mickaelsilva/chewBBACA.git
@@ -10,26 +11,24 @@ To install chewBBACA, simply select the directory where you want it to be instal
 
 This will create the chewBBACA dir in the present directory with all the needed scripts. 
 
-to update chewBBACA you simply 
+Whenever you want to update chewBBACA you simply run:  
 
 ```
  git pull
 ```
 
-You will also need to install all the all the following dependencies. Prodigal and BLAST must be added to the PATH variables.
+You will also need to install all the software dependencies indicated below. 
 
-You may use this pip command to install the python dependencies automatically (cd to the chewBBACA folder):
+You may use this _pip_ command to install the python dependencies automatically. Change to chewBBACA folder and run the following command:
 
 ```
 pip install -r requirements.txt
 ```
 
-* [git](https://git-scm.com/)
-
 Python dependencies:
+* [Python 2.7.13](https://www.python.org/downloads/release/python-2713/)
 * [Biopython 1.66 ](http://biopython.org/wiki/Main_Page)
 * [HTSeq 0.6.1p1](http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html)
-
 
 Other dependencies:
 * BLAST 2.5.0+ ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.5.0/
@@ -46,9 +45,10 @@ export PATH="<install_dir>/chewBBACA/allelecall/:$PATH"
 export PATH="<install_dir>/chewBBACA/createschema/:$PATH"
 export PATH="<install_dir>/SchemaEvaluator/:$PATH"
 ```
+
 **0.3 Folder structure**
 
-*This step is optional and is directed to users without much experience in running scripts.*
+*This step is optional and is presented here for users without much experience in running scripts.*
 We suggest that  for each analysis for a given schema, chewBBACA should be run in a directory (chewbacca_wrkDIR) containing the following directory structure: 
 ```
     .../chewbacca_wrkDIR/
