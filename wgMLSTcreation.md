@@ -12,6 +12,7 @@
 `--cpu` Number of CPUs to use
 
 `--bsr` (Optional) Minimum BSR for locus similarity. Default set to 0.6. 
+[comment]: <> (Link to explanation of BSR threshold)
 
 `-t` (Optional) taxon to use for prodigal training input
 
