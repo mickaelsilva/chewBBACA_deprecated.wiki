@@ -1,0 +1,1 @@
+Next [Schema Creation] (https://github.com/mickaelsilva/chewBBACA/wiki/SchemaCreation)
