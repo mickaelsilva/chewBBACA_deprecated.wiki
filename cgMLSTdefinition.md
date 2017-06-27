@@ -28,7 +28,12 @@ gi_406708523_ref_NC_018646.1_:c1944065-1941807.fasta	1	2
 
 In this example the allele call was ran for 3 genomes.
 Both locus presented had an exact match or an infered allele for one genome, while 2 genomes had issues or didn't have the locus. The CDS returned for the first locus is present in another locus, while the same happens for the second locus, from which we may clearly infer that a locus is being overrepresented by this two locus, since both are catching the same CDS.
-**TODO@JAC: Explain better this section. E**
+
+
+[comment]: <> (**TODO@JAC: Explain better this section. E** WTF ?)
+
+
+
 
 
 **4.2 Evaluate wgMLST call quality per genome**
