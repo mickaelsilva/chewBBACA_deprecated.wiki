@@ -8,6 +8,7 @@ chewBBACA is a comprehensive pipeline for the creation and validation of whole g
 This wiki was created with the dual purpose of serving as readme file and tutorial for the software.
 
 chewBBACA is currently being developed in python 2.7, and will be updated shortly for python 3.0.
+
 Use [BBACA gitter](https://gitter.im/BBACA/Lobby) for direct chat interaction.
 
 **Important Notes before starting:**
