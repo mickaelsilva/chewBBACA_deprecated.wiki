@@ -1,4 +1,4 @@
-### 1. Setting up the analysis
+### 1. Setting up chewBBACA
 
 **1.1 Installing chewBBACA**
 
