@@ -4,7 +4,7 @@
 
 ## 1.2 Defining a wg/pgMLST schema
 
-### 1.2.1 Define your pan genome schema based on a set of genomes:**
+### 1.2.1 Define your pan genome schema based on a set of genomes:
 
 `chewBBACA.py CreateSchema -i listGenomes -o OutputFolderName --cpu 4`
 
