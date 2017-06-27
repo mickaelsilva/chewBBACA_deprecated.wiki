@@ -1,5 +1,5 @@
 # ChewBBACA wiki contents
-0. [Setting up the analysis](SetUp)
+0. [Setting up chewBBACA](SetUp)
  * 1.1 Installing chewBBACA
  * 1.2 PATH settings for chewBBACA
  * 1.3 Folder structure
