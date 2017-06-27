@@ -1,4 +1,4 @@
-### 1. Schema Creation
+# 1. Schema Creation
 
 ## 1.1 What is a Schema and how is it defined
 
