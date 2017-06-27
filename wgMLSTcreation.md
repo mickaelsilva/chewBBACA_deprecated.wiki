@@ -29,9 +29,7 @@
 One FASTA file per locus in the `-o`directory created in the dir where the files are found. The FASTA file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
 ----------
-**Or create a wgMLST schema from a set of pre-determined annotated genomes. The command is the following:**
-
-[comment]: <> (What is pre-determined annotated genomes?)
+**Or create a wgMLST schema from a set of FASTA files containing all the annotated CDSs for a given set of genomes. The command is the following:**
 
 `CreateSchema.py -i allffnfile.fasta -l 200 --cpu 4`
 
@@ -39,7 +37,7 @@ One FASTA file per locus in the `-o`directory created in the dir where the files
 
 `-i`  Input file with concatenated gene sequences
 
-`-l` minimum locus lenght (removes any loci with length equal or less the specified value)
+`-l` minimum locus length (removes any loci with length equal or less the specified value)
 
 `--cpu` (optional) number of cpus to use for BLAST, will work for the latest BLAST releases
 
@@ -56,12 +54,9 @@ One FASTA file per gene in the `schema_seed/`directory that is created in the di
 
 The script creates a selection of unique loci present in the input file. 
 
-Firstly, it removes CDSs that are contained within larger CDSs (for instance, if the CDSs are identical but are annotated with different start codons) and CDSs smaller than indicated in the `-g` parameter. 
+Firstly, it removes CDSs that are contained within larger CDSs (for instance, if the CDSs are identical but are annotated with different start codons) and CDSs smaller than indicated in the `-l` parameter. 
 
-
-[comment]: <> (- g or -l ? )
-
-The second step is grouping all the genes by performing BLAST of all genes against each other. Pairwise gene comparisons with Blast Score Ratio (BSR) greater than 0.6 are considered alleles of the same locus and the larger allele is kept in the list.
+The second step is grouping all the genes by performing BLAST of all genes against each other. Pairwise allele comparisons with Blast Score Ratio (BSR) greater than 0.6 are considered alleles of the same locus and the larger allele is kept in the list.
 
 
 
