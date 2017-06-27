@@ -51,7 +51,7 @@ export PATH="<install_dir>/SchemaEvaluator/:$PATH"
 *This step is optional and is directed to users without much experience in running scripts.*
 We suggest that  for each analysis for a given schema, chewBBACA should be run in a directory (chewbacca_wrkDIR) containing the following directory structure: 
 ```
-	.../chewbacca_wrkDIR/
+    .../chewbacca_wrkDIR/
     .../chewbacca_wrkDIR/genomes 
     .../chewbacca_wrkDIR/schema
 ```
