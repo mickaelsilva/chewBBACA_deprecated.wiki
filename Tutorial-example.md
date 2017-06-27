@@ -1,3 +1,6 @@
+[comment]: <> (Create chewbbaca-tutorial git)
+
+
 ## Schema creation 
 was performed using the **32** _Streptococcus agalactiae_ complete genomes available at NCBI,
  resulting in a wgMLST schema of **3129 loci**.
