@@ -1,5 +1,8 @@
-### 2. Schema Creation
-**Define your pan genome schema based on a set of genomes:**
+### 1. Schema Creation
+
+1.1 What is a Schema and how is it defined
+
+1.2.1 **Define your pan genome schema based on a set of genomes:**
 
 `chewBBACA.py CreateSchema -i listGenomes -o OutputFolderName --cpu 4`
 
@@ -35,7 +38,7 @@ One FASTA file per locus in the `-o`directory created in the dir where the files
 
 
 ----------
-**Create a wgMLST schema from a set of FASTA files containing all the annotated CDSs for a given set of genomes. 
+1.2.1 **Create a wgMLST schema from a set of FASTA files containing all the annotated CDSs for a given set of genomes. 
 
 The command is the following:**
 
