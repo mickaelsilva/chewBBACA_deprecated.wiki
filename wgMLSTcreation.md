@@ -28,8 +28,16 @@
 
 One FASTA file per locus in the `-o`directory created in the dir where the files are found. The FASTA file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
+
+
+[comment]: <> (Explain the pairwise comparison of files)
+
+
+
 ----------
-**Or create a wgMLST schema from a set of FASTA files containing all the annotated CDSs for a given set of genomes. The command is the following:**
+**Create a wgMLST schema from a set of FASTA files containing all the annotated CDSs for a given set of genomes. 
+
+The command is the following:**
 
 `CreateSchema.py -i allffnfile.fasta -l 200 --cpu 4`
 
