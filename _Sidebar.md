@@ -10,7 +10,6 @@
 
 3. [Allele Calling](AlleleCalling)
 
-3. [Allele call using the wgMLST schema](AlleleCalling)
 4. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
  * 4.1 Detect possible paralog loci
  * 4.2 Evaluate wgMLST call quality per genome
