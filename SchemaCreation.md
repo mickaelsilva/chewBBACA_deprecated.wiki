@@ -1,6 +1,14 @@
 # 1. Schema Creation
 
 ## 1.1 What is a Schema and how is it defined
+A Schema is a pre-defined set of loci that is used in MLST analyses. Traditional MLST schemas relied in 7 locus that were fragments of housekeeping genes. Each locus was defined by a pair of primers and a starting sequence.
+
+In wg/cgMLST analyses schemas are set of loci that are:
+ * present in the majority of strains , typically 95% of the strains analysed for the Schema creation, for core genome (cg) MLST Schemas. The 5% of loci that aren't identified in all of the strains 
+ * present in any analysed strain for the schema creation, for pan genome /whole genome (pg/wg) MLST schemas 
+ * present in less than 95% of the strains, for accessory genome 
+
+
 
 ## 1.2 Defining a wg/pgMLST schema
 
