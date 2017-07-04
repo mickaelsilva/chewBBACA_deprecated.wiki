@@ -46,33 +46,8 @@ Given a set of genomes in FASTA format , chewBBACA offers the option to create a
 
 One FASTA file per locus in the `-o`directory created in the dir where the files are found. The FASTA file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
-
-
 [comment]: <> (Explain the pairwise comparison of files)
 
-----------
-### 1.2.2 Create a wgMLST schema from a set of FASTA files containing all the annotated CDSs for a given set of genomes. 
-
-The command is the following:**
-
-`CreateSchema.py -i allffnfile.fasta -l 200 --cpu 4`
-
-**Parameters:**
-
-`-i`  Input file with concatenated gene sequences
-
-`-l` minimum locus length (removes any loci with length equal or less the specified value)
-
-`--cpu` (optional) number of cpus to use for BLAST, will work for the latest BLAST releases
-
-`--bsr` (Optional) Minimum BSR for locus similarity. Default at 0.6. 
-
-
-**Input file definition:**
-
- `allffnfile.fasta` : a fasta file resulting from concatenating all the FASTA files containing all the loci of the genomes we want to use for creating the wgMLST schema. In Genebank these files usually have the *.fnn*  extension. A commonly used and highly efficient software for bacterial genome annotation, [Prokka](https://github.com/tseemann/prokka), also provides *.ffn* files as output. Another source for bacteria .ffn files is NCBI at ftp://ftp.ncbi.nih.gov/genomes/archive/old_genbank/Bacteria/
-
-**Outputs:** 
 
 One FASTA file per gene in the `schema_seed/`directory that is created in the dir where the files are found. The FASTA file names are the given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create the FASTA file named  `gi_193804931_gb_AE005672.3_2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
