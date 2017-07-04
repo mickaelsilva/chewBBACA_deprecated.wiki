@@ -48,7 +48,7 @@ One FASTA file per locus in the `-o`directory created in the dir where the files
 
 [comment]: <> (Explain the pairwise comparison of files)
 
-
+[comment]: <> (
 One FASTA file per gene in the `schema_seed/`directory that is created in the dir where the files are found. The FASTA file names are the given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create the FASTA file named  `gi_193804931_gb_AE005672.3_2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
 The script creates a selection of unique loci present in the input file. 
@@ -56,7 +56,7 @@ The script creates a selection of unique loci present in the input file.
 Firstly, it removes CDSs that are contained within larger CDSs (for instance, if the CDSs are identical but are annotated with different start codons) and CDSs smaller than indicated in the `-l` parameter. 
 
 The second step is grouping all the genes by performing BLAST of all genes against each other. Pairwise allele comparisons with Blast Score Ratio (BSR) greater than 0.6 are considered alleles of the same locus and the larger allele is kept in the list.
-
+)
 
 
 [comment]: <> (It is the iterative pairwise comparison ? Explain better)
