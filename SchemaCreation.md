@@ -13,8 +13,7 @@ It is important to consider that these definitions are always operational in nat
 
 In cg/wg/pg/ag MLST schemas, contrary to MLST schemas, each loci correspond to a Coding Sequences (CDS). Depending on the allele calling algorithm, the alleles for a given loci can be coding sequences or best matches to existing sequence without enforcing the need for the allele to be a coding sequence. Some allele calling algorithms test if the best match to the reference alleles is a CDS by verifying if there is a start or stop codon. In **chewBBACA**, Schemes are composed by loci and all the alleles of the given loci defined as CDS by the [Prodigal Software](http://prodigal.ornl.gov/). This adds a extra layer of confirmation of which is the most probable coding sequence for each allele. 
 
-### 1.2.1 Define your pan genome schema based on a set of genomes
-
+### 1.2.1 Define your wgMLST schema
 Given a set of genomes in FASTA format , chewBBACA offers the option to create a new schema by defining the non-paralogous loci present in all the genomes. The algorithm first defines the CDS of each genome with Prodigal and compares them 
 
 **Command**
