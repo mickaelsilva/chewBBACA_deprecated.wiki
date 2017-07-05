@@ -14,7 +14,8 @@ It is important to consider that these definitions are always operational in nat
 In cg/wg/pg/ag MLST schemas, contrary to MLST schemas, each loci correspond to a Coding Sequences (CDS). Depending on the allele calling algorithm, the alleles for a given loci can be coding sequences or best matches to existing sequence without enforcing the need for the allele to be a coding sequence. Some allele calling algorithms test if the best match to the reference alleles is a CDS by verifying if there is a start or stop codon. In **chewBBACA**, Schemes are composed by loci and all the alleles of the given loci defined as CDS by the [Prodigal Software](http://prodigal.ornl.gov/). This adds a extra layer of confirmation of which is the most probable coding sequence for each allele. 
 
 ### 1.2.1 Define your wgMLST schema
-Given a set of genomes in FASTA format , chewBBACA offers the option to create a new schema by defining the non-paralogous loci present in all the genomes. The algorithm first defines the CDS of each genome with Prodigal and compares them 
+
+Given a set of genomes in FASTA format , chewBBACA offers the option to create a new schema by defining the non-paralogous loci present in all the genomes. The algorithm first defines the CDS of each genome with Prodigal. Then all the CDSs in the genomes are compared in a pairwise fashion, resulting in a single file containing the distinct CDSs identified in both genomes. Firstly, it removes CDSs that are contained within larger CDSs, which is the case if the CDS are identical but are annotated with different start codons. Then it removes all CDSs with less base pairs  than indicated in the `-l` parameter. The second step is grouping all the genes by performing BLASTP of all genes against each other and calculating the Blast Score Ration (BSR).  Pairwise allele comparisons with Blast Score Ratio _BSR_ greater than 0.6 are considered alleles of the same locus and the larger allele (in bp) is kept in the list. This overall procedure is similar to the[Allele Calling](AlleleCall) procedure. The resulting lists are also compared in pairwise fashion until a single list is returned containing the defined loci for the wgMLST schema
 
 **Command**
 
@@ -35,17 +36,10 @@ Given a set of genomes in FASTA format , chewBBACA offers the option to create a
 
 `-t` (Optional) taxon to use for prodigal training input
 
-
-[comment]: <> (Link to prodigal training explanation in Allele call)
-
-
 `-l` minimum locus length (removes any loci with length equal or less the specified value). Default set to 200nt.
 
 **Outputs:** 
 
 One FASTA file per locus in the `-o`directory created in the dir where the files are found. The FASTA file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection.
 
-[comment]: <> (Explain the pairwise comparison of files)
-
-[comment]: <> (One FASTA file per gene in the `schema_seed/`directory that is created in the dir where the files are found. The FASTA file names are the given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create the FASTA file named  `gi_193804931_gb_AE005672.3_2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named short. The contents of this dir is already explained in the folder structure subsection. The script creates a selection of unique loci present in the input file.  Firstly, it removes CDSs that are contained within larger CDSs .for instance, if the CDSs are identical but are annotated with different start codons. and CDSs smaller than indicated in the `-l` parameter. The second step is grouping all the genes by performing BLAST of all genes against each other. Pairwise allele comparisons with Blast Score Ratio _BSR_ greater than 0.6 are considered alleles of the same locus and the larger allele is kept in the list.)
 
