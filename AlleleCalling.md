@@ -79,6 +79,7 @@ The column headers stand for:
 
 * PLOT - possible locus on the tip of a contig (partial match)
 ![PLOT example](http://i.imgur.com/oiynNoK.png)
+
 [comment]: <> (Expand this explanation: Add figure ) 
 
 * NIPH - Non-informative paralogous hit . Two or more BLAST matches with BSR>0.6 for the protein. This is taken to indicate that the locus could have paralogous copies in the genomes and should be removed from the analysis due to the potential presence of multiple alleles in the same genome. These may represent multiple copies of the same gene in the genome (for instance, occurring when there are multiple copies of the same mobile genetic element - MGE - in the genome - see NIPHEM). A high number of NIPH may also indicate a poorly assembled genome, with a high number of smaller contigs.
