@@ -90,6 +90,7 @@ The column headers stand for:
 * ALM - allele 20% larger than locus size mode (match CDS length> locus mode length + locus mode length * 0.2) to the currently identified set of alleles for a given locus
 * ASM - allele 20% smaller than locus size mode (match CDS length < locus mode length - locus mode length * 0.2) to the currently identified set of alleles for a given locus
 ![ALM ASM example](http://i.imgur.com/l1MDyEz.png)
+
 [comment]: <> (Expand this explanation: Add figure add explanation below . Can we change this threshold?) 
 
 The ALM and ASM impose a size variation limit since in the majority of loci the allele lengths are quite conserved. However, some loci can have larger variation in allele length and those should can be manually curated.
