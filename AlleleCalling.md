@@ -123,9 +123,11 @@ NC_011595.fna	gi|215481761|ref|NC_011595.1|&2897154-2897985&-	LNF
 
 An abridged example of an output file for `< outPrefix >_< datestamp>/RepeatedLoci.txt` :
 
-gene	PC	NDC
-gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	1	0
-gi_126640115_ref_NC_009085.1_:103903-104649.fasta	1	0
+```
+gene	PC	NDC  
+gi_126640115_ref_NC_009085.1_:1032446-1033294.fasta	1	0  
+gi_126640115_ref_NC_009085.1_:103903-104649.fasta	1	0  
+```
 
 [comment]: <> (**TODO @JAC** : explain output result )
 
