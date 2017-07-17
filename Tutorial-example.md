@@ -30,12 +30,12 @@ Run on intel core i7 with:
  
 returned a set of 24 loci that were removed from further analysis.
 
-`/home/user/chewBBACA/utils/RemoveGenes.py -i results_alleles.txt -g RepeatedLoci.txt -o alleleCallMatrix_cg.tsv`
+`chewBBACA.py RemoveGenes -i results_alleles.txt -g RepeatedLoci.txt -o alleleCallMatrix_cg.tsv`
 
 
 A set of **1136** loci were found to be present in all the analyzed complete genomes, while **1264** loci were present in at least 95%.
 
-`/home/user/chewBBACA/utils/TestGenomeQuality.py -i alleleCallMatrix_cg.tsv -n 13 -t 200 -s 5`
+`chewBBACA.py TestGenomeQuality -i alleleCallMatrix_cg.tsv -n 13 -t 200 -s 5`
 
 ![Genome quality testing of complete genomes](http://i.imgur.com/Zh6GRk9.png)
 
@@ -61,7 +61,7 @@ Run on a slurm based HPC :
 
 Since our complete genomes allele call was performed with the wgMLST schema we need to remove the loci that constitute the auxiliary genome, in order to concatenate the matrixes with the same loci.
 
-```/home/user/chewBBACA/utils/RemoveGenes.py -i alleleCallMatrix.tsv -g listgenes_core.txt -o cg_completegenomes --inverse```
+```chewBBACA.py RemoveGenes -i alleleCallMatrix.tsv -g listgenes_core.txt -o cg_completegenomes --inverse```
 
 This command removes all loci that are not present int listgenes_core. The output cg_completegenomes.tsv file can now be concatenated with the result allele call of the 680 genomes.
 
