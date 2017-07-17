@@ -66,7 +66,7 @@ Since our complete genomes allele call was performed with the wgMLST schema we n
 This command removes all loci that are not present int listgenes_core. The output cg_completegenomes.tsv file can now be concatenated with the result allele call of the 680 genomes.
 
 While the presence of locus in 95% of genomes remains constant at around **1200** loci,considering all 
-or most of the genomes (90%<x<100%), the number of loci present in all genomes is very low (36) and presents some variation when some specific genomes are removed from the analysis.
+or most of the genomes (90%<x<100%), the number of loci present in all genomes is very low (34) and presents some variation when some specific genomes are removed from the analysis.
 
 `chewBBACA.py TestGenomeQuality -i results_alleles.tsv -n 13 -t 300 -s 5`
 
