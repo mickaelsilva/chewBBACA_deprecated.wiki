@@ -41,7 +41,7 @@ A set of **1136** loci were found to be present in all the analyzed complete gen
 
 
 ## Enriching the dataset analysis
-with other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016 ) 
+with other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016, downloadable zip file [here](https://drive.google.com/file/d/0Bw6VuoagsdhmaWEtR25fODlJTEk/view?usp=sharing)) 
 and analyzed with [MLST](https://github.com/tseemann/mlst) in order to exclude possible mislabeled 
 samples as Streptococcus Agalactiae. A total of **682 genomes** were downloaded being two detected 
 as being a different species/contamination and removed from the analysis. 
