@@ -15,7 +15,7 @@ Run on intel core i7 with:
 ## Alleles were called
 for the **32** genomes using the wgMLST schema and results were analysed. 
 
-```/home/user/chewBBACA/allelecall/BBACA.py -i listgenomes.txt -g listgenes.txt -o results --cpu 6 -t Streptococcus_Agalactiae```
+```chewBBACA.py Allelecall -i listgenomes.txt -g listgenes.txt -o results --cpu 6 -t Streptococcus_Agalactiae```
 
 Run on intel core i7 with:
     
@@ -48,7 +48,7 @@ as being a different species/contamination and removed from the analysis.
 Allele call was performed on the remaining 680 genomes using the **1264 loci** for schema validation. Paralog detection found no paralog loci.
 
 
-```/home/user/chewBBACA/allelecall/BBACA.py -i .genomes/ -g listgenes.txt -o results --cpu 6 -t Streptococcus_Agalactiae```
+```chewBBACA.py Allelecall -i .genomes/ -g listgenes.txt -o results --cpu 6 -t Streptococcus_Agalactiae```
 
 Run on a slurm based HPC :
 
@@ -62,7 +62,7 @@ Run on a slurm based HPC :
 The matrix with the cgMLST alleles called for the complete genomes was extracted (from the wgMLST matrix) to concatenate with the allele matrix result, for further analysis
 
 
-```/home/user/chewBBACA/utils/Extract_cgAlleles.py -i alleleCallMatrix_all.tsv -o cgMLST.tsv```
+```chewBBACA.py ExtractCgMLST -i alleleCallMatrix_all.tsv -o cgMLST.tsv```
 
 
 While the presence of locus in 95% of genomes remains constant at around **1200** loci,considering all 
