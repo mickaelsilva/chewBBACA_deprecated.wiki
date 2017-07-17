@@ -5,7 +5,6 @@
  * 0.3 Folder structure
 1. [Schema Creation](SchemaCreation)
  * Create the schema based on genomes
- * Create the schema based on annotated genomes
 
 2. [Allele Calling](AlleleCalling)
 
