@@ -12,8 +12,8 @@ chewBBACA is currently being developed in python 2.7, and will be updated shortl
 Use [BBACA gitter](https://gitter.im/BBACA/Lobby) for direct chat interaction.
 
 ## Tutorial contents 
-1. [Setting up the analysis](SetUp)
-2. [wgMLST schema creation](wgMLSTcreation)
-3. [Allele call using the wgMLST schema](AlleleCalling)
-4. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
-5. [Evaluate your schema](SchemaEval)
+0. [Setting up the analysis](SetUp)
+1. [wgMLST schema creation](wgMLSTcreation)
+2. [Allele call using the wgMLST schema](AlleleCalling)
+3. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
+4. [Evaluate your schema](SchemaEval)
