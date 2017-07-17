@@ -78,16 +78,17 @@ The column headers stand for:
 [comment]: <> (BSR below threshold ) 
 
 * PLOT - possible locus on the tip of a contig (partial match)
-
+![PLOT example](http://i.imgur.com/oiynNoK.png)
 [comment]: <> (Expand this explanation: Add figure ) 
 
 * NIPH - Non-informative paralogous hit . Two or more BLAST matches with BSR>0.6 for the protein. This is taken to indicate that the locus could have paralogous copies in the genomes and should be removed from the analysis due to the potential presence of multiple alleles in the same genome. These may represent multiple copies of the same gene in the genome (for instance, occurring when there are multiple copies of the same mobile genetic element - MGE - in the genome - see NIPHEM). A high number of NIPH may also indicate a poorly assembled genome, with a high number of smaller contigs.
 
 * NIPHEM - same as NIPH but with exact matches.
+![NIPH example](http://i.imgur.com/AMpqkdt.png)
 
 * ALM - allele 20% larger than locus size mode (match CDS length> locus mode length + locus mode length * 0.2) to the currently identified set of alleles for a given locus
 * ASM - allele 20% smaller than locus size mode (match CDS length < locus mode length - locus mode length * 0.2) to the currently identified set of alleles for a given locus
-
+![ALM ASM example](http://i.imgur.com/l1MDyEz.png)
 [comment]: <> (Expand this explanation: Add figure add explanation below . Can we change this threshold?) 
 
 The ALM and ASM impose a size variation limit since in the majority of loci the allele lengths are quite conserved. However, some loci can have larger variation in allele length and those should can be manually curated.
@@ -129,5 +130,7 @@ gi_126640115_ref_NC_009085.1_:103903-104649.fasta	1	0
 The column headers stand for:
 * PC -Paralog Count - number of times a CDS on this locus as been found in another locus
 * NDC - Non-Determined Locus count -  Number of times the alleles the target locus was not exact match to an allele  (EXC) or a new inferred allele (INF). (i.e. locus can be a LNF, PLOT, NIPH, ASM, ALM). It helps to decide towards excluding the locus if this number is also large.  
+
+![PARALOG example](http://i.imgur.com/y7tmOlE.png)
 
 [comment]: <> (EXplain better. Maybe a figure?  )
