@@ -30,12 +30,12 @@ Run on intel core i7 with:
  
 returned a set of 24 loci that were removed from further analysis.
 
-`/home/user/chewBBACA/utils/RemoveGenes.py -i results_alleles.txt -g RepeatedLoci.txt -o alleleCallMatrix.tsv`
+`/home/user/chewBBACA/utils/RemoveGenes.py -i results_alleles.txt -g RepeatedLoci.txt -o alleleCallMatrix_cg.tsv`
 
 
 A set of **1136** loci were found to be present in all the analyzed complete genomes, while **1264** loci were present in at least 95%.
 
-`/home/user/chewBBACA/utils/TestGenomeQuality.py -i alleleCallMatrix.tsv -n 13 -t 200 -s 5`
+`/home/user/chewBBACA/utils/TestGenomeQuality.py -i alleleCallMatrix_cg.tsv -n 13 -t 200 -s 5`
 
 ![Genome quality testing of complete genomes](http://i.imgur.com/Zh6GRk9.png)
 
@@ -62,7 +62,7 @@ Run on a slurm based HPC :
 The matrix with the cgMLST alleles called for the complete genomes was extracted (from the wgMLST matrix) to concatenate with the allele matrix result, for further analysis
 
 
-```/home/user/chewBBACA/utils/Extract_cgAlleles.py -i alleleCallMatrix.tsv -o cgMLST.tsv```
+```/home/user/chewBBACA/utils/Extract_cgAlleles.py -i alleleCallMatrix_all.tsv -o cgMLST.tsv```
 
 
 While the presence of locus in 95% of genomes remains constant at around **1200** loci,considering all 
