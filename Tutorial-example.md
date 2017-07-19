@@ -116,10 +116,9 @@ At first sight, most of the removed genomes (57) were located on the lower numbe
 bp/N50 (fig.2) and the higher number of contigs (fig.3)
 
 The remaining 5 genomes were individually checked :
- 
-    1- GCA_000186445.1 [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000186445.1) - 21 contigs but only 1 is above 10k (Scaffold with lot of N ,134 real contigs)
-    2- GCA_000221325.2 [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000221325.2)- NCBI curated it out of RefSeq for having a genome length too large
-    3- GCA_000427055.1 [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000427055.1)- NCBI curated it out of RefSeq for having many frameshifted proteins
-    4- GCA_000289455.1 [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000289455.1)- No ST found...
-    5- GCA_000288835.1 [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000288835.1)- NCBI curated it out of RefSeq for having many frameshifted proteins
-
+    
+1. **GCA_000186445.1** [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000186445.1) - 21 contigs but only 1 is above 10k (Scaffold with lot of N ,134 real contigs)
+2. **GCA_000221325.2** [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000221325.2)- NCBI curated it out of RefSeq for having a genome length too large
+3. **GCA_000427055.1** [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000427055.1)- NCBI curated it out of RefSeq for having many frameshifted proteins
+4. **GCA_000289455.1** [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000289455.1)- No ST found...
+5. **GCA_000288835.1** [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_000288835.1)- NCBI curated it out of RefSeq for having many frameshifted proteins
