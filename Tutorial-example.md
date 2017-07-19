@@ -41,7 +41,7 @@ A set of **1136** loci were found to be present in all the analyzed complete gen
 `chewBBACA.py TestGenomeQuality -i alleleCallMatrix_cg.tsv -n 13 -t 200 -s 5`
 
 ![Genome quality testing of complete genomes](http://i.imgur.com/Zh6GRk9.png)
-
+[larger image](http://i.imgur.com/Zh6GRk9.png)
 
 ## Enriching the dataset analysis
 with other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016, downloadable zip file [here](https://drive.google.com/file/d/0Bw6VuoagsdhmaWEtR25fODlJTEk/view?usp=sharing)) 
@@ -74,6 +74,7 @@ or most of the genomes (90%<x<100%), the number of loci present in all genomes i
 `chewBBACA.py TestGenomeQuality -i results_alleles.tsv -n 13 -t 300 -s 5`
 
 ![Genome quality testing of all genomes](http://i.imgur.com/j4u22ZE.png)
+[larger image here](http://i.imgur.com/j4u22ZE.png)
 
 We selected the results at threshold 25 for further analysis as it presented a significant
  loci presence in 95% of genomes change (+50 loci) and an acceptable loci 
@@ -103,11 +104,13 @@ The first plot representing the total number of bp on contigs with a size over
 10k bp and the N50 of all assemblies, sorted by decreasing values
 
 ![Genome Analysis](http://i.imgur.com/I0fNqtd.png)
+[larger image](http://i.imgur.com/I0fNqtd.png)
 
 The second plot representing the total number of contigs and the number of 
 contigs over 10k bp
 
 ![Genome Analysis 2](http://i.imgur.com/fabxi0Z.png)
+[larger image](http://i.imgur.com/fabxi0Z.png)
 
 At first sight, most of the removed genomes (57) were located on the lower number of 
 bp/N50 (fig.2) and the higher number of contigs (fig.3)
