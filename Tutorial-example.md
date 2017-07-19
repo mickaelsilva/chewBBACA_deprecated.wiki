@@ -1,5 +1,8 @@
 [comment]: <> (Create chewbbaca-tutorial git)
 
+Tutorial git available [here](https://github.com/mickaelsilva/chewBBACA_tutorial)
+
+All information about NCBI genomes used in this example is on the .tsv file inside the genomes folder.
 
 ## Schema creation 
 was performed using the **32** _Streptococcus agalactiae_ complete genomes available at NCBI,
@@ -43,7 +46,7 @@ A set of **1136** loci were found to be present in all the analyzed complete gen
 ## Enriching the dataset analysis
 with other assemblies submitted as **Streptococcus Agalactiae** on NCBI were downloaded ( 03-08-2016, downloadable zip file [here](https://drive.google.com/file/d/0Bw6VuoagsdhmaWEtR25fODlJTEk/view?usp=sharing)) 
 and analyzed with [MLST](https://github.com/tseemann/mlst) in order to exclude possible mislabeled 
-samples as Streptococcus Agalactiae. A total of **682 genomes** were downloaded being two detected 
+samples as Streptococcus Agalactiae. A total of **682 genomes** were downloaded being 2 (GCA_000323065.2_ASM32306v2 and GCA_001017915.1_ASM101791v1) detected 
 as being a different species/contamination and removed from the analysis. 
 Allele call was performed on the remaining 680 genomes using the **1264 loci** for schema validation. Paralog detection found no paralog loci.
 
