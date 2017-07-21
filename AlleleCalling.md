@@ -29,6 +29,8 @@ Having defined the wgMLST schema with one allele per locus, we can proceed to us
 
 `--fc` Force continue (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fc the program will force the resuming with no prompting.
 
+`--fr` Force reset (optional). Resume mode usually works with a question being prompted to the user to which the user must answer. Sometimes this may prevent the user to use the resume leaving the program waiting for the answer, using --fr the program will force the restart with no prompting.
+
 [comment]: <> (correct the sentence) 
 
 `-t` (Optional) taxon to use for prodigal training input
