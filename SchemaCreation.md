@@ -19,11 +19,11 @@ Given a set of genomes in FASTA format , chewBBACA offers the option to create a
 
 **Command**
 
-`chewBBACA.py CreateSchema -i listGenomes -o OutputFolderName --cpu 4`
+`chewBBACA.py CreateSchema -i genomesFolder/ -o OutputFolderName --cpu 4`
 
 **Parameters**
 
-`-i` file containing the path to the list of genomes. One file path (must be full path) to any fasta/multifasta file containing all the complete or draft genomes 
+`-i` folder containing the genomes (alternative : list of genomes with full path, one per line.)
 
 `-o` prefix for the output folder for the schema, chewBBACA ready
 
