@@ -1,10 +1,10 @@
 ### 4. Selecting a cgMLST schema from the wgMLST schema 
 
 
-[comment]: <> (Move 4.2 to the Schema evaluation Create new section corresponding to the module)
+[comment]: <> (Move 4.1 to the Schema evaluation Create new section corresponding to the module)
 
 
-**4.2 Evaluate wgMLST call quality per genome**
+**4.1 Evaluate wgMLST call quality per genome**
 
 Useful to determine a core genome and remove genomes that may have technical issues. The algorithm description is the following:
 
@@ -31,7 +31,7 @@ original set of 714 genomes and a scheme of 3266 loci, using a parameter `-n 12`
 
 [comment]: <> (Move from imgur to github? add interactive plotly? USe the tutorial example ?  )
 
- **4.3 Creating a clean allelic profile for PHYLOViZ** 
+ **4.2 Creating a clean allelic profile for PHYLOViZ** 
  
 Clean an alleles.txt raw output file from an allele calling to a PHYLOViZ readable file. Keep the locus with only Exact matches or new alleles found for all genomes.
 
