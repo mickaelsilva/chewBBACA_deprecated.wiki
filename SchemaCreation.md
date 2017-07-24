@@ -36,7 +36,7 @@ Given a set of genomes in FASTA format , chewBBACA offers the option to create a
 
 `-t` (Optional) taxon to use for prodigal training input
 
-`-l` minimum locus length (removes any loci with length equal or less the specified value). Default set to 200nt.
+`-l`(Optional)  minimum locus length (removes any loci with length equal or less the specified value). Default set to 200nt.
 
 **Outputs:** 
 
