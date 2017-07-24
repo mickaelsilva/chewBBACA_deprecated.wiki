@@ -43,9 +43,6 @@ All the subdirectories in the chewBBACA dir  must be on the PATH if you want to 
 ```
 export PATH="<install_dir>/chewBBACA/:$PATH"
 export PATH="<install_dir>/chewBBACA/utils/:$PATH"
-export PATH="<install_dir>/chewBBACA/allelecall/:$PATH"
-export PATH="<install_dir>/chewBBACA/createschema/:$PATH"
-export PATH="<install_dir>/SchemaEvaluator/:$PATH"
 ```
 
 ## 0.4 Folder structure
