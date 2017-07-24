@@ -8,7 +8,7 @@ Analyze your alleles for a set of parameters, taking special consideration on th
 install python dependencies with:
 
 ```
-cd createschema/
+cd SchemaEvaluator/
 pip install -r requirements.txt
 ```
 
