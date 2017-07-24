@@ -2,7 +2,8 @@
 0. [Setting up chewBBACA](SetUp)
  * 0.1 Installing chewBBACA
  * 0.2 PATH settings for chewBBACA
- * 0.3 Folder structure
+ * 0.3 PATH settings for chewBBACA
+ * 0.4 Folder structure
 1. [Schema Creation](SchemaCreation)
  * Create the schema based on genomes
 
