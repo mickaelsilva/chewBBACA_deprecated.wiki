@@ -29,8 +29,7 @@ pip install -r requirements.txt
 
 Python dependencies:
 * [Python 2.7.13](https://www.python.org/downloads/release/python-2713/)
-* [Biopython 1.66 ](http://biopython.org/wiki/Main_Page)
-* [HTSeq 0.6.1p1](http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html)
+* [Biopython 1.70 ](http://biopython.org/wiki/Main_Page)
 
 Other dependencies:
 * BLAST 2.5.0+ ftp://ftp.ncbi.nih.gov/blast/executables/blast+/2.5.0/
