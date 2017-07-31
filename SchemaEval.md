@@ -5,18 +5,8 @@
 
 Analyze your alleles for a set of parameters, taking special consideration on the allele CDS and the allele sizes per gene/locus
 
-install python dependencies with:
 
-```
-cd SchemaEvaluator/
-pip install -r requirements.txt
-```
-
-Python dependencies:
-* numpy
-* [Biopython 1.66 ](http://biopython.org/wiki/Main_Page)
-
-Other dependencies:
+Dependencies:
 * [mafft](http://mafft.cbrc.jp/alignment/software/linux.html)
 * [clustalw2](http://www.clustal.org/download/2.1/)
 
