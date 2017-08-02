@@ -61,3 +61,6 @@ The allele call is essential because some paralogous loci can still be present o
 
 Every time an allele call is performed with novel genomes there is the possibility that some loci are revealed to be paralogous in the schema, but tests made so far on several bacterial species (Data not shown) revealed that after 500 diverse strains or more analysed, no novel paralogous loci are detected. 
 
+### 1.4 Evaluating the wgMLST schema
+
+After the allele call the schema can be evaluated using the (Schema Evaluation)[aa] module 
