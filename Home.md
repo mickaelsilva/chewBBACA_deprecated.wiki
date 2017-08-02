@@ -1,6 +1,6 @@
 # chewBBACA: BSR-Based Allele Calling Algorithm
 
-!(pipeline example)[http://i.imgur.com/7KYGeav.png]
+![pipeline example](http://i.imgur.com/7KYGeav.png)
 
 **chewBBACA** stands for "BSR-Based Allele Calling Algorithm". The "chew" part could be thought as "Comprehensive and  Highly Efficient Workflow" but at this point still needs a bit of work to make that claim so we just add "chew" to add extra coolness to the software name. BSR stands for BLAST Score Ratio as proposed by  [Rasko DA et al.](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-6-2) 
 
