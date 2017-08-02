@@ -1,6 +1,6 @@
 # ChewBBACA wiki contents
 
-0. [Setting up chewBBACA](SetUp)
+0. [Setting up chewBBACA](0.-Setting-up-chewBBACA)
  * 0.1 Installing chewBBACA
  * 0.2 PATH settings for chewBBACA
  * 0.3 PATH settings for chewBBACA
