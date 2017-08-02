@@ -11,7 +11,7 @@
  * 1.2 Create your wgMLST schema
  * 1.3 Performing Allele Calling
 
-2. [Allele Calling](Allele%20Calling)
+2. [Allele Calling](3.-Allele-Calling)
 
 3. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
  * 3.1 Evaluate wgMLST call quality per genome
