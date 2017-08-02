@@ -1,11 +1,15 @@
 # ChewBBACA wiki contents
+
 0. [Setting up chewBBACA](SetUp)
  * 0.1 Installing chewBBACA
  * 0.2 PATH settings for chewBBACA
  * 0.3 PATH settings for chewBBACA
  * 0.4 Folder structure
+
 1. [Schema Creation](SchemaCreation)
- * Create the schema based on genomes
+ * 1.1 What is a Schema and how is it defined
+ * 1.2 Create your wgMLST schema
+ * 1.3 Performing Allele Calling
 
 2. [Allele Calling](AlleleCalling)
 
