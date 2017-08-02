@@ -17,7 +17,7 @@ Some allele calling algorithms test if the best match to the reference alleles i
 
 In **chewBBACA**, Schemes are composed by loci and all the alleles of the given loci defined as CDS by the [Prodigal Software](http://prodigal.ornl.gov/). This adds a extra layer of confirmation of which is the most probable coding sequence for each allele. 
 
-### 1.2 Create your wgMLST schema
+## 1.2 Create your wgMLST schema
 
 Given a set of genomes in FASTA format , chewBBACA offers the option to create a new schema by defining the non-paralogous loci present in all the genomes. 
 
@@ -51,7 +51,7 @@ This overall procedure is similar to the [Allele Calling](AlleleCalling) procedu
 One FASTA file per locus in the `-o`directory created in the dir where the files are found. 
 The FASTA file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named `short`. The contents of this dir is already explained in the folder structure subsection.
 
-### 1.3 Performing Allele Calling to curate the schema
+## 1.3 Performing Allele Calling to curate the schema
 
 The next step of the wgMLST schema definition is to further validate it by performing allele calling with it and the same genomes used for schema creation. 
 
@@ -61,6 +61,6 @@ The allele call is essential because some paralogous loci can still be present o
 
 Every time an allele call is performed with novel genomes there is the possibility that some loci are revealed to be paralogous in the schema, but tests made so far on several bacterial species (Data not shown) revealed that after 500 diverse strains or more analysed, no novel paralogous loci are detected. 
 
-### 1.4 Evaluating the wgMLST schema
+## 1.4 Evaluating the wgMLST schema
 
 After the allele call the schema can be evaluated using the (Schema Evaluation)[SchemaEval] module 
