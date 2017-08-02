@@ -51,7 +51,7 @@ This overall procedure is similar to the [Allele Calling](AlleleCalling) procedu
 One FASTA file per locus in the `-o`directory created in the dir where the files are found. 
 The FASTA file names are given according the FASTA annotation for each coding sequence. For example the locus with the annotation ` >gi|193804931|gb|AE005672.3|:2864-3112 Streptococcus pneumoniae TIGR4, complete genome` will create a FASTA file named  `gi_193804931_gb_AE005672.3_:2864-3112.fasta`. It will also create the necessary files for the allele call, by creating the directory named `short`. The contents of this dir is already explained in the folder structure subsection.
 
-### 1.3 Performing Allele Calling
+### 1.3 Performing Allele Calling to curate the schema
 
 The next step of the wgMLST schema definition is to further validate it by performing allele calling with it and the same genomes used for schema creation. 
 
