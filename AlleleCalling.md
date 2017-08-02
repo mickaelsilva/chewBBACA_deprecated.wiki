@@ -1,5 +1,12 @@
-### 3.  Allele call using the wgMLST schema 
+# 3.  Allele calling 
+
+## 3.1. What is an allele? 
+
+
+ 
 [comment]: <> (Add subtitles )
+
+## 3.1. Performing the Allele Call 
 
 Having defined the wgMLST schema with one allele per locus, we can proceed to use it to call alleles on the target genomes.  The command is the following:
 
