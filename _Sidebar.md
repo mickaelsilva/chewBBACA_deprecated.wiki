@@ -6,7 +6,7 @@
  * 0.3 PATH settings for chewBBACA
  * 0.4 Folder structure
 
-1. [Schema Creation](SchemaCreation)
+1. [Schema Creation](1.-Schema-Creation)
  * 1.1 What is a Schema and how is it defined
  * 1.2 Create your wgMLST schema
  * 1.3 Performing Allele Calling
