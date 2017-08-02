@@ -57,10 +57,10 @@ The next step of the wgMLST schema definition is to further validate it by perfo
 
 More details on how to perform this can be found in the [Allele Calling](AlleleCalling) section. 
 
-The allele call is essential because some paralogous loci can still be present on the schema. When the allele calling algorithm is run, it detects if a CDS on the genome under analysis matches more than one loci in the schema, indicating that those loci might be paralogous. The Aallele call then outputs a list of such loci to be removed from the wgMLST schema or to be further analysed. 
+The allele call is essential because some paralogous loci can still be present on the schema. When the allele calling algorithm is run, it detects if a CDS on the genome under analysis matches more than one loci in the schema, indicating that those loci might be paralogous. The Allele call then outputs a list of such loci to be removed from the wgMLST schema or to be further analysed. 
 
 Every time an allele call is performed with novel genomes there is the possibility that some loci are revealed to be paralogous in the schema, but tests made so far on several bacterial species (Data not shown) revealed that after 500 diverse strains or more analysed, no novel paralogous loci are detected. 
 
 ### 1.4 Evaluating the wgMLST schema
 
-After the allele call the schema can be evaluated using the (Schema Evaluation)[aa] module 
+After the allele call the schema can be evaluated using the (Schema Evaluation)[SchemaEval] module 
