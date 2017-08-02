@@ -48,5 +48,7 @@ Basic usage:
 
 `-g` (optional) list of genomes to remove, one per line, advised to use genomes that perform worst on statistics or use the result from the testGenomeQuality script
 
+`-p` (optional) minimum percentage of loci presence (e.g 0.95 to get a matrix with the loci that are present in at least 95% of the genomes)
+
 [comment]: <> (rawDataToClean.tsv should be the name previously shown as the output)
 
