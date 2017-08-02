@@ -15,8 +15,8 @@ The general workflow of chewBBACA is represented in the following image:
 ![pipeline example](http://i.imgur.com/7KYGeav.png)
  
 ## Tutorial contents 
-0. [Setting up the analysis](SetUp)
-1. [wgMLST schema creation](wgMLSTcreation)
-2. [Allele call using the wgMLST schema](AlleleCalling)
+0. [Setting up the analysis](0.-Setting-up-chewBBACA)
+1. [wgMLST schema creation](1.-Schema-Creation)
+2. [Allele call using the wgMLST schema](3.-Allele-Calling)
 3. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
 4. [Evaluate your schema](SchemaEval)
