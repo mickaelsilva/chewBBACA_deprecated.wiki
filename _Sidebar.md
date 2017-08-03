@@ -14,6 +14,9 @@
  * 1.3 Performing Allele Calling
 
 2. [Allele Calling](3.-Allele-Calling)
+ * 2.1. What is an allele?
+
+
 
 3. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
  * 3.1 Evaluate wgMLST call quality per genome
