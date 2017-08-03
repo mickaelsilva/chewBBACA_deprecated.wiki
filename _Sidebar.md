@@ -15,8 +15,7 @@
 
 2. [Allele Calling](2.-Allele-Calling)
  * 2.1. What is an allele?
-
-
+ * 2.2. Performing the Allele Calling on a slurm cluster
 
 3. [Defining a cgMLST schema from the wgMLST schema](cgMLSTdefinition)
  * 3.1 Evaluate wgMLST call quality per genome
