@@ -1,4 +1,5 @@
 # ChewBBACA wiki contents
+[Homepage](https://github.com/mickaelsilva/chewBBACA/wiki)
 
 0. [Setting up chewBBACA](0.-Setting-up-chewBBACA)
  * 0.1 Installing chewBBACA
