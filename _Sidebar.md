@@ -13,7 +13,7 @@
  * 1.2 Create your wgMLST schema
  * 1.3 Performing Allele Calling
 
-2. [Allele Calling](3.-Allele-Calling)
+2. [Allele Calling](2.-Allele-Calling)
  * 2.1. What is an allele?
 
 
