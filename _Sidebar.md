@@ -5,6 +5,7 @@
  * 0.2 Software dependencies
  * 0.3 PATH settings for chewBBACA
  * 0.4 Folder structure
+ * 0.5 Other important notes
 
 1. [Schema Creation](1.-Schema-Creation)
  * 1.1 What is a Schema and how is it defined
