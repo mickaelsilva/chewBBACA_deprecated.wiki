@@ -24,9 +24,9 @@ Usage:
 
 `-t` maximum threshold, will start at 5 increasing in a step of 5 until t
 
-The output consists of a set of plots per iteration and a removedGenomes.txt file with the information of which genomes were removed per threshold when it reaches a stable point (no more genomes are removed)
+The output consists on a plot and a removedGenomes.txt file with the information of which genomes were removed per threshold when it reaches a stable point (no more genomes are removed)
 
-Example of an output can be seen [here](http://i.imgur.com/jlTV2vg.png) . This examples use an 
+Example of a plot can be seen [here](http://i.imgur.com/jlTV2vg.png) . This examples use an 
 original set of 714 genomes and a scheme of 3266 loci, using a parameter `-n 12`,`-s 5` and `-t 300`.
 
 [comment]: <> (Move from imgur to github? add interactive plotly? USe the tutorial example ?  )
@@ -48,7 +48,7 @@ Basic usage:
 
 `-g` (optional) list of genomes to remove, one per line, it is advisable to use to use genomes that perform worst on statistics or use the result from the testGenomeQuality script
 
-`-p` (optional) minimum percentage of loci presence (e.g 0.95 to get a matrix with the loci that are present in at least 95% of the genomes)
+`-p` (optional) minimum percentage of loci presence (e.g 0.95 to get a matrix with the loci that are present in at least 95% of the genomes). Default is 100%.
 
 [comment]: <> (rawDataToClean.tsv should be the name previously shown as the output)
 
