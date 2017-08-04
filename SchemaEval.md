@@ -16,9 +16,9 @@ The following visualization tools are later used on the html (not to install):
 
 # How to run
 
-Main script that calls alleSizeStats.py and CheckCDS.py creating an html file for an easier results reading.
+The main script that calls alleSizeStats.py and CheckCDS.py creates an html file for an easier results reading.
 
-The optional parameters refer to the analysis of the alleles size. This analysis will calculate the mode size per gene and using that value -/+ a threshold (0.05 default) it will consider the allele as being a good allele if it is still considered within the threshold. It is given to the user the choice of the threshold and the choice to consider that a gene is considered "Conserved" if only one of the alleles is outside the threshold (default) or all the alleles must be within the threshold to be considered a "Conserved allele.
+The optional parameters refer to the analysis of the alleles size. This analysis will calculate the mode size per gene and using that value -/+ a threshold (0.05 default) it will consider the allele "good" if it is still considered within the threshold. It is given to the user the choice of the threshold and the choice to consider that a gene is considered as "Conserved" if only one of the alleles is outside the threshold (default) or to impose that all the alleles must be within the threshold to be considered a "Conserved allele.
 
 	% chewBBACA.py SchemaValidation -i genes/ -ta 11 -l rms/ratemyschema.html --cpu 3
 	
@@ -38,7 +38,7 @@ The optional parameters refer to the analysis of the alleles size. This analysis
 
 `-t` (optional) threshold used to calculate the range at which the allele is considered good (default=0.05)
 
-`--light` (optional) skip mafft and clustal run, faster but less information on individual loci pages
+`--light` (optional) skip mafft and clustal run, faster but provides less information on individual loci pages
 
 ### Two extra tab separated output files
 
