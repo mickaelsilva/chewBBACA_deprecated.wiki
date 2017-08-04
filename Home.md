@@ -12,7 +12,7 @@ Use [BBACA gitter](https://gitter.im/BBACA/Lobby) for direct chat interaction.
 
 The general workflow of chewBBACA is represented in the following image: 
 
-![pipeline example](http://i.imgur.com/7KYGeav.png)
+![pipeline example](http://i.imgur.com/aqNsv7i.png)
  
 ## Tutorial contents 
 0. [Setting up the analysis](0.-Setting-up-chewBBACA)
